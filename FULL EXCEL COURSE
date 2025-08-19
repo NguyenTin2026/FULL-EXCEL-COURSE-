@@ -1,0 +1,1985 @@
+***** Excel COURSE *****
+@@@  EXCEL FUNCTIONS
+- Excel có nhiều công thức được tạo sẵn, gọi là hàm. Các hàm được gõ theo   =    và theo tên hàm.
+Ví dụ     =Sum
+- Phạm vi luôn nằm trong dấu ngoặc đơn.
+Function	                                                                   Description
+=AND	                                                                   Returns TRUE or FALSE based on two or more conditions
+=AVERAGE	                                                           Calculates the average (arithmetic mean)
+=AVERAGEIF	                                                   Calculates the average of a range based on a TRUE or FALSE condition
+=AVERAGEIFS	                                                   Calculates the average of a range based on one or more TRUE/FALSE conditions
+=CONCAT	                                                           Links together the content of multiple cells
+=COUNT	                                                           Counts cells with numbers in a range
+=COUNTA	                                                           Counts all cells in a range that has values, both numbers and letters
+=COUNTBLANK	                                                   Counts blank cells in a range
+=COUNTIF	                                                           Counts cells as specified
+=COUNTIFS	                                                           Counts cells in a range based on one or more TRUE or FALSE condition
+=IF	                                                                           Returns values based on a TRUE or FALSE condition
+=IFS	                                                                   Returns values based on one or more TRUE or FALSE conditions
+=LEFT	                                                                  Returns values from the left side of a cell
+=LOWER	                                                          Reformats content to lowercase
+=MAX	                                                                  Returns the highest value in a range
+=MEDIAN	                                                          Returns the middle value in the data
+=MIN	                                                                  Returns the lowest value in a range
+=MODE	                                                                  Finds the number seen most times. The function always returns a single number
+=NPV	                                                                 The NPV function is used to calculate the Net Present Value (NPV)
+=OR	                                                                 Returns TRUE or FALSE based on two or more conditions
+=RAND	                                                                 Generates a random number
+=RIGHT	                                                                 Returns values from the right side of a cell
+=STDEV.P	                                                         Calculates the Standard Deviation (Std) for the entire population
+=STDEV.S	                                                         Calculates the Standard Deviation (Std) for a sample
+=SUM	                                                                 Adds together numbers in a range
+=SUMIF	                                                                 Calculates the sum of values in a range based on a TRUE or FALSE condition
+=SUMIFS	                                                         Calculates the sum of a range based on one or more TRUE or FALSE condition
+=TRIM	                                                                 Removes irregular spacing, leaving one space between each value
+=VLOOKUP	                                                        Allows vertical searches for values in a table
+=XOR	                                                                Returns TRUE or FALSE based on two or more conditions
+
+@@@  EXCEL FORMATTING
+- Excel có nhiều cách để định dạng và tạo kiểu cho bảng tính.
+ ? Tại sao phải định dạng và thiết kế bảng tính của bạn?
+     - Làm cho nó dễ đọc và dễ hiểu hơn
+     - Làm cho nó tinh tế hơn
+- Tạo kiểu là thay đổi giao diện của ô, chẳng hạn như thay đổi màu sắc, phông chữ, kích thước phông chữ, đường viền, định dạng số, v.v.
++) Các chức năng tạo kiểu được sử dụng nhiều nhất là:
+        - Màu sắc
+        - Phông chữ
+        - Đường viền 
+        - Định dạng số
+        - Lưới
+- Có hai cách để truy cập các lệnh tạo kiểu trong Excel:
+    1. Dải ruy băng
+    2. Menu định dạng, bằng cách nhấp chuột phải vào ô
+
+- Lệnh tạo kiểu trong Ribbon:   https://www.w3schools.com/excel/formatting1.jpg
+Ribbon có thể được mở rộng bằng cách nhấp vào biểu tượng mũi tên/dấu mũ ở bên phải. Điều này cho phép truy cập vào nhiều lệnh hơn: https://www.w3schools.com/excel/formatting2.jpg
+https://www.w3schools.com/excel/formatting2.jpg
+https://www.w3schools.com/excel/formatting3.png
+
+- Lệnh tạo kiểu nhấp chuột phải vào ô
+Bạn cũng có thể nhấp chuột phải vào bất kỳ ô nào để định dạng nó:  https://www.w3schools.com/excel/formatting4.jpg
+
+==> TÓM TẮT CHƯƠNG:  Định dạng được sử dụng để làm cho bảng tính dễ đọc hơn. Có nhiều cách để thêm kiểu. Những cách phổ biến nhất là; Màu sắc, Phông chữ, Định dạng số và Lưới.
+
+@@@ EXCEL FORMAT PAINTER
+- Lệnh định dạng là lệnh cho phép bạn sao chép định dạng từ ô này sang ô khác.
+- Công cụ Định dạng có thể được sử dụng để sao chép vào các ô hoặc phạm vi riêng lẻ.
+- Format Painter được sử dụng bằng cách nhấp vào nút của nó trên thanh Ribbon, nằm trong nhóm Clipboard.
+https://www.w3schools.com/excel/format_painter1.png
+
++) Cách sử dụng Format Painter:
+1.  Chọn ô mà bạn muốn sao chép
+2.  Nhấp vào nút Định dạng Painter
+3.  Chọn một ô hoặc phạm vi
+Hãy thử một số ví dụ và sao chép định dạng với Màu sắc và Đặc điểm phông chữ, chẳng hạn như in đậm, in nghiêng và gạch chân: https://www.w3schools.com/excel/format_painter2.png
+https://www.w3schools.com/excel/format_painter3.png
+https://www.w3schools.com/excel/format_painter4.png
+https://www.w3schools.com/excel/format_painter5.png
+! LƯU Ý !:  đường viền chấm bi xung quanh A1. Điều này cho biết định dạng đã được sao chép và sẵn sàng để dán. Hãy dán nó vào B1!
+https://www.w3schools.com/excel/format_painter6.png
+
+- Sao chép và dán màu vào nhiều ô
+https://www.w3schools.com/excel/format_painter7.png
+https://www.w3schools.com/excel/format_painter8.png
+https://www.w3schools.com/excel/format_painter9.png
+https://www.w3schools.com/excel/format_painter10.png
+
+- Sao chép đặc điểm của phông chữ
+https://www.w3schools.com/excel/format_painter11.png
+https://www.w3schools.com/excel/format_painter12.png
+https://www.w3schools.com/excel/format_painter13.png
+https://www.w3schools.com/excel/format_painter14.png
+
+@@@  EXCEL FORMAT COLORS
+- Color:  Màu sắc được chỉ định bằng cách lựa chọn hoặc sử dụng mã Hexadecimal và RGB.
+MẸO:  Bạn có thể tìm hiểu thêm về màu sắc trong Hướng dẫn về màu HTML/CSS của chúng tôi.
+
+- Màu thập lục phân
+    - Excel hỗ trợ các giá trị màu Hexadecimal.
+    - Màu thập lục phân được chỉ định bằng:  .#RRGGBB
+    - RR (đỏ), GG (xanh lá cây) và BB (xanh lam) là các số nguyên thập lục phân nằm giữa 00 và FF, biểu thị cường độ của màu.
+Ví dụ: #0000FF được hiển thị màu xanh lam vì thành phần màu xanh lam được đặt ở giá trị cao nhất (FF) và các thành phần khác được đặt thành 00.
+
+- Màu RGB
+   - Excel hỗ trợ các giá trị màu RGB.
+   - Giá trị màu RGB được chỉ định bằng:  .rgb( RED , GREEN , BLUE )
+
+- Áp dụng màu sắc
+    - Có thể áp dụng màu sắc cho ô, văn bản và đường viền.
++) Cách áp dụng màu cho ô:
+1.  Chọn màu
+2.  Chọn phạm vi
+3.  Nhấp vào nút Tô màu (Nút " Tô màu " ghi nhớ màu bạn đã sử dụng lần trước).
+     https://www.w3schools.com/excel/colors3.png
++) Các tùy chọn màu được khám phá bằng cách nhấp vào biểu tượng mũi tên xuống, bên cạnh lệnh Tô màu:
+     https://www.w3schools.com/excel/colors4.png
++) Tùy chọn này cho phép chọn màu chủ đề, màu chuẩn hoặc sử dụng mã HEX hoặc RGB bằng cách nhấp vào tùy chọn Thêm màu:
+     https://www.w3schools.com/excel/colors5.png
+
+- Màu sắc được tạo thành từ đỏ, xanh lá cây, xanh lam và mang tính phổ quát. Nhập một màu theo một cách sẽ cung cấp cho bạn mã theo cách khác. Ví dụ, nếu bạn nhập mã HEX, nó sẽ cung cấp cho bạn mã RGB cho cùng một màu.
+Ví Dụ:
+Bắt đầu với chủ đề và màu sắc tiêu chuẩn:   https://www.w3schools.com/excel/colors6.png
+                                                                        https://www.w3schools.com/excel/colors7.png
++) Hãy thử áp dụng các màu sau:
+Màu chủ đề là xanh lam (dấu 5) đến A3:F3.
+Màu chủ đề là xanh lá cây (dấu 6) và A5:F5.
+==>  Hãy áp dụng màu sắc bằng mã HEX và RGB.
+https://www.w3schools.com/excel/colors9.png
+https://www.w3schools.com/excel/colors10.png
+https://www.w3schools.com/excel/colors11.png
+LƯU Ý: rằng việc áp dụng mã HEX sẽ cho ra mã RGB có cùng màu và hiển thị vị trí của màu đó trên bản đồ màu.
+https://www.w3schools.com/excel/colors12.png
+LƯU Ý: rằng việc nhập mã RGB cũng cung cấp mã HEX có cùng màu và cho bạn biết vị trí của màu trên bản đồ màu.
+
+@@@ EXCEL FORMAT FONTS
+- Định dạng phông chữ:  Bạn có thể định dạng phông chữ theo bốn cách khác nhau: màu sắc, tên phông chữ, kích thước và các đặc điểm khác.
+
+- Màu chữ:  Màu mặc định của phông chữ là màu đen.
+                    Màu sắc được áp dụng cho phông chữ bằng cách sử dụng chức năng " Màu phông chữ ".
++) Cách áp dụng màu sắc cho phông chữ:
+1.  Chọn ô
+2.  Chọn màu chữ
+3.  Nhập văn bản
+Ví dụ:
+https://www.w3schools.com/excel/fonts1.png
+https://www.w3schools.com/excel/fonts2.png
+https://www.w3schools.com/excel/fonts3.png
+https://www.w3schools.com/excel/fonts4.png
+
+- Tên phông chữ
+   - Phông chữ mặc định trong Excel là Calibri.
+   - Có thể thay đổi tên phông chữ cho cả số và văn bản.
+? Tại sao phải thay đổi tên phông chữ trong Excel?
+     - Làm cho dữ liệu dễ đọc hơn
+     - Làm cho bài thuyết trình hấp dẫn hơn
+ 
++) Cách thay đổi tên phông chữ:
+1.  Chọn một phạm vi
+2.  Nhấp vào menu thả xuống tên phông chữ
+3.  Chọn một phông chữ
+Ví dụ:
+https://www.w3schools.com/excel/fonts5.png
+https://www.w3schools.com/excel/fonts6.png
+https://www.w3schools.com/excel/fonts7.png
+
+- Kích thước phông chữ
++) Để thay đổi kích thước phông chữ, chỉ cần nhấp vào menu thả xuống kích thước phông chữ:
+     https://www.w3schools.com/excel/fontsize1.png
+
+- Đặc điểm của phông chữ
++) Bạn có thể áp dụng các đặc điểm khác nhau cho phông chữ như:
+1.  In đậm
+2.  Nghiêng
+3.  Gạch chân
+3.  Strike through
+- Các lệnh có thể được tìm thấy bên dưới menu thả xuống tên phông chữ:  https://www.w3schools.com/excel/fonts8.png
+Gạch ngang(Strike through) được áp dụng bằng cách nhấp vào biểu tượng Gạch ngang (ab) hoặc sử dụng phím tắt CTRL + 5 hoặc Command + Shift + X.
+
+TÓM TẮT CHƯƠNG:  Phông chữ có thể được thay đổi theo bốn cách khác nhau: màu sắc, tên phông chữ, kích thước và các đặc điểm khác. Phông chữ được thay đổi để làm cho bảng tính dễ đọc và tinh tế hơn.
+
+@@@  EXCEL FORMAT BORDERS
+- Định dạng đường viền:  Có thể thêm và xóa đường viền. Có thể thay đổi màu sắc và kiểu dáng.
+? Tại sao phải định dạng đường viền?
+     - Làm cho tài liệu dễ đọc và dễ hiểu hơn
+     - Nhấn mạnh những điểm chính
+- Có thể truy cập menu Borders trong Ribbon, trong nhóm Font:   https://www.w3schools.com/excel/borders1.png (Nút này ghi nhớ đường viền bạn đã sử dụng lần trước).
+
+- Thêm đường viên
+    - Có thể thêm đường viền bằng cách nhấp vào nút Đường viền(Border) .
+    - Thay đổi kiểu, màu hoặc loại đường viền là lựa chọn của bạn.
+    - Nút tùy chọn bên cạnh lệnh Border cung cấp các tùy chọn cho nhiều loại đường viền hơn.
+    - Nhấp vào nút tùy chọn để xem tổng quan về các tùy chọn đường viền khác nhau.
+       https://www.w3schools.com/excel/borders2.png
+Ví dụ:
+https://www.w3schools.com/excel/borders3.png
+
+- Màu viền(Border Colors)
+   - Đường viền màu được thêm vào bằng cách chọn màu trước khi thêm đường viền.
+   - Màu sắc có thể được thay đổi trong menu Màu viền:   https://www.w3schools.com/excel/borders4.png
+Ví dụ: 
+https://www.w3schools.com/excel/borders5.png
+
+- Kiểu viền(Border style)
+    - Kiểu đường viền có thể thay đổi được.
+    - Có thể truy cập menu này trong menu Kiểu đường viền.
++) Excel cung cấp 6 kiểu đường viền khác nhau:
+1.  Đường nét liền
+2.  Đường nét đứt
+3.  Đường chấm chấm
+4.  Dòng trung bình
+5.  Đường kẻ dày
+6.  Đường đôi
+
+TÓM TẮT CHƯƠNG:  Có thể thêm đường viền với nhiều màu sắc và kiểu dáng khác nhau. Nút đường viền ghi nhớ các thiết lập đường viền được sử dụng lần cuối. Các tùy chọn được truy cập từ nút tùy chọn đường viền, bên cạnh nút đường viền.
+
+@@@  EXCEL NUMBER FORMATS
+- Định dạng số mặc định là Chung(general).
+? Tại sao phải thay đổi định dạng số?
+1.  Làm cho dữ liệu có thể giải thích được
+2.  Chuẩn bị dữ liệu cho các hàm để Excel hiểu được loại dữ liệu bạn đang làm việc.
++) Ví dụ về định dạng số:
+        - Tổng quan
+        - Con số
+        - Tiền tệ
+        - Thời gian
+- Có thể thay đổi định dạng số bằng cách nhấp vào menu thả xuống Định dạng số, truy cập trong Ribbon, nằm trong nhóm Số:  https://www.w3schools.com/excel/numbers1.png
+LƯU Ý:  Bạn có thể chuyển đổi chế độ xem Ribbon để truy cập nhiều tùy chọn định dạng Số hơn.
+https://www.w3schools.com/excel/numbers2.png
+Ví dụ: (chuyển đổi từ con số sang đơn vị tiền tệ)
+https://www.w3schools.com/excel/numbers3.png
+https://www.w3schools.com/excel/numbers4.png
+==> Vậy là xong! Định dạng Số đã được thay đổi từ Chung thành Tiền tệ.
+LƯU Ý:  Theo mặc định, ứng dụng sẽ sử dụng đơn vị tiền tệ địa phương của bạn.
+LƯU Ý:  Tiền tệ có thể thay đổi. Ví dụ, thay vì sử dụng USD như trong ví dụ, bạn có thể quyết định sử dụng $ hoặc EUR . Nó được thay đổi trong menu thả xuống, nhấp vào More Number Formats ở cuối menu. Sau đó, nhấp vào Currency .
+LƯU Ý:  các con số trông có vẻ lộn xộn. Hãy giải quyết bằng cách giảm số thập phân. Điều này giúp bài trình bày gọn gàng hơn.
+
+- Số thập phân
+    - Số lượng chữ số thập phân có thể tăng hoặc giảm.
++) Có hai lệnh:
+- Tăng số thập phân
+- Giảm số thập phân
+Nhấp vào chúng sẽ làm giảm hoặc tăng số chữ số thập phân.
+Bạn có thể tìm thấy các lệnh này bên cạnh menu thả xuống Định dạng số.
+https://www.w3schools.com/excel/decimals1.png (tăng số thập phân)
+https://www.w3schools.com/excel/decimals2.png (giảm số thập phân)
+LƯU Ý:  Giảm số thập phân có thể khiến Excel làm tròn lên hoặc xuống các số khi nhiều số thập phân bị xóa. Điều này có thể gây nhầm lẫn nếu bạn đang thực hiện các phép tính nâng cao yêu cầu số chính xác
+Ví dụ:
+https://www.w3schools.com/excel/decimals3.png
+https://www.w3schools.com/excel/decimals4.png
+
+Mẹo chuyên nghiệp: Có thể nhấp vào mũi tên ở góc trên bên trái của hàng 1 và cột A để đánh dấu tất cả các ô trong trang tính. Điều này có thể hữu ích nếu bạn muốn thay đổi định dạng Số hoặc thay đổi Số thập phân cho tất cả các ô.
+
+TÓM TẮT CHƯƠNG:  Có thể thay đổi định dạng số để làm cho bảng tính dễ hiểu hơn hoặc để chuẩn bị ô cho các hàm. Bạn có thể tăng và giảm số thập phân để làm cho bản trình bày gọn gàng.
+
+@@@ EXCEL FORMAT GRIDS(lưới)
+- Theo mặc định, đường lưới được hiển thị trong Excel.
+- Tuy nhiên, lưới có thể được gỡ bỏ.
+? Tại sao phải xóa lưới ?
+1.  Làm cho bảng tính dễ đọc hơn
+2.  Làm cho bảng tính tinh tế hơn
++) Làm thế nào để loại bỏ lưới:
+1.  Nhấp vào xem(view) trong thanh điều hướng Ribbon
+2.  Bỏ chọn lưới
+https://www.w3schools.com/excel/grids1.png
+Ví dụ trước khi xóa đường lưới:  https://www.w3schools.com/excel/grids2.png
+Ví dụ sau khi xóa đường lưới:     https://www.w3schools.com/excel/grids3.png
+LƯU Ý:   Xóa đường lưới sẽ xóa đường lưới của tất cả các ô trong bảng tính.
+
+@@@  EXCEL REGIONAL FORMAT SETTINGS(Cài đặt định dạng khu vực)
+-  Excel cung cấp các thiết lập định dạng khu vực cho nhiều ngôn ngữ và phong cách trình bày thông tin khác nhau.
++) Thiết lập khu vực ảnh hưởng đến một số điều như:
+1.  Định dạng ngày tháng theo lịch
+2.  Số thập phân
+3.  Định dạng tiền tệ mặc định
+4.  Công thức phân cách
+- Dấu phân cách công thức:   là các ký hiệu được sử dụng để phân tách các đối số trong một hàm.
+  Các ký hiệu phổ biến nhất là dấu phẩy    (,)      và dấu chấm phẩy       (;)
+   
+Ví dụ (cài đặt ngôn ngữ khu vực tiếng Anh sử dụng dấu phẩy):    =AND([logical1], [logical2], ...)
+Ví dụ (Trong khi ngôn ngữ vùng miền của Đức sử dụng dấu chấm phẩy):   =AND([logical1]; [logical2]; ...)
+
+- Ví dụ về cài đặt định dạng khu vực
+Sau đây là các ký tự phân cách ngày tháng, số thập phân và công thức được hiển thị với cài đặt tiếng Anh (Mỹ):   https://www.w3schools.com/excel/img_excel_us_formats.png
+Sau đây là các ký tự phân cách ngày tháng, số thập phân và công thức được hiển thị bằng cài đặt tiếng Đức :        https://www.w3schools.com/excel/img_excel_german_formats.png
+
+LƯU Ý:  Định dạng tiếng Anh (Mỹ) sử dụng tháng/ngày/năm và định dạng tiếng Đức sử dụng ngày.tháng.năm cho ngày dương lịch.
+               Định dạng tiếng Anh (Mỹ) cũng sử dụng dấu chấm ( .) cho ký hiệu thập phân và định dạng tiếng Đức sử dụng dấu phẩy ( ,).
+
+- Thay đổi cài đặt định dạng khu vực
+    - Có thể truy cập vào mục Thay đổi Cài đặt Định dạng Khu vực trong phần tùy chọn(options) của menu Tệp:   https://www.w3schools.com/excel/img_excel_regional_settings.png
+    - Chọn tùy chọn này sẽ mở hộp thoại nơi bạn có thể chọn cài đặt ngôn ngữ khu vực ưa thích của mình:             https://www.w3schools.com/excel/img_excel_language_selection.png
+
+@@@  EXCEL SORT(Sắp xếp)
+ - Các phạm vi có thể được sắp xếp bằng lệnh SORT ASCENDING and SORT DESCENDING
+    +) Sắp xếp tăng dần:  từ nhỏ đến lớn.
+    +) Sắp xếp giảm dần: từ lớn nhất đến nhỏ nhất.
+Các lệnh sắp xếp cũng áp dụng cho văn bản , sử dụng thứ tự AZ.
+LƯU Ý: Để sắp xếp một phạm vi có nhiều hơn một cột, toàn bộ phạm vi phải được chọn. Việc sắp xếp chỉ có thể phá vỡ mối quan hệ giữa các cột.
+Các lệnh chỉ có thể tìm thấy trong RIBBON dưới menu Sắp xếp & Lọc:  https://www.w3schools.com/excel/sort_1.png
+- Ví dụ sắp xếp (văn bản)
+LƯU Ý: A1 không được bao gồm vì nó là tiêu đề của cột. Đây là hàng dành riêng cho bộ lọc. Bao gồm nó sẽ hòa trộn nó với phần còn lại.
+- Ví dụ sắp xếp (số): Nó sẽ sắp xếp theo thứ tự từ bé nhất đến lớn nhất, hoặc sắp xếp từ lớn nhất đến bé nhất.
+
+- Sắp xếp nhiều hơn một cột: Chọn toàn bộ phạm vi khi sắp xếp các phạm vi có nhiều hơn một cột.
+LƯU Ý: Khi sắp xếp nhiều cột, nó sẽ luôn sắp xếp theo cột đầu tiên (ngoài cùng bên trái).
+
+@@@  EXCEL FILTER(Bộ lọc)
+- Có thể sử dụng bộ lọc để sắp xếp và ẩn dữ liệu. Điều này giúp phân tích dữ liệu dễ dàng hơn.
+LƯU Ý:  Bộ lọc tương tự như định dạng bảng nhưng có thể áp dụng hoặc hủy kích hoạt.
+Có thể truy cập vào menu ở chế độ view(xem) Ribbon mặc định hoặc trong phần DỮ LIỆU(Data) trên thanh điều hướng:  https://www.w3schools.com/excel/filter_1.png
+- Áp dụng bộ lọc:  Bộ lọc được áp dụng bằng cách chọn một phạm vi và nhấn vào lệnh Bộ lọc(Filter).
+Điều quan trọng là phải có một hàng tiêu đề khi áp dụng bộ lọc. Có tiêu đề rất hữu ích để làm cho dữ liệu dễ hiểu.
+LƯU Ý:  Bộ lọc được áp dụng cho hàng trên cùng trong một phạm vi.
+Như ví dụ đây:  https://www.w3schools.com/excel/filter_2.png
+https://www.w3schools.com/excel/filter_3.png
+https://www.w3schools.com/excel/filter_3.png
+
+- Một ví dụ không hoạt động:  Hãy xóa hàng 1(hàng tiêu đề) và áp dụng bộ lọc cho hàng 1 mới để xem điều gì xảy ra:  https://www.w3schools.com/excel/filter_4.png
+==> Bộ lọc đã được áp dụng và đã thay thế cho hàng tiêu đề. Điều quan trọng là phải dành riêng một hàng tiêu đề cho bộ lọc.
+- Filter Options(Tùy chọn bộ lọc): Các tùy chọn bộ lọc cho phép sắp xếp và lọc. Áp dụng bộ lọc sẽ giữ nguyên mối quan hệ giữa các cột trong khi sắp xếp và lọc.
+- Sorting(Phân loại): Các phạm vi có thể được sắp xếp và mối quan hệ giữa các cột được giữ nguyên.
+    Sắp xếp tăng dần(AZ) theo thứ tự từ nhỏ đến lớn.
+    Sắp xếp giảm dần(ZA) theo thứ tự từ lớn nhất đến nhỏ nhất.
+- Filter(Lọc): Có thể áp dụng bộ lọc để ẩn và sắp xếp dữ liệu. Điều này hữu ích cho việc phân tích, để chọn dữ liệu bạn muốn xem hoặc không muốn xem.
+                       https://www.w3schools.com/excel/filter_8.png
+LƯU Ý: "Items"(vật phẩm) là các danh mục khác nhau trong cột đó.
+Tất cả các mục đều được chọn theo mặc định. Các mục được chọn là những mục được hiển thị. Bỏ chọn để ẩn.
+Bỏ chọn tất cả các mục ngoại trừ Bug, đây là loại mà chúng ta muốn hiển thị:  https://www.w3schools.com/excel/filter_9.png
+Nhấp vào OK:  https://www.w3schools.com/excel/filter_10.png
+                          https://www.w3schools.com/excel/filter_11.png
+==> Nó sẽ phân loại ra theo Bug.
+LƯU Ý:  Các hàng không được chọn sẽ bị ẩn chứ không bị xóa.
+LƯU Ý:  Kiểm tra các mục sẽ hiển thị lại các hàng.
+
+@@@  EXCEL TABLES 
+- Các phạm vi có thể được chuyển đổi thành bảng.
+- Bảng giúp cấu trúc và sắp xếp dữ liệu dễ dàng hơn.
+LƯU Ý:  Chức năng lọc tương tự như bảng. Bộ lọc có thể được sử dụng tốt hơn nếu chức năng duy nhất cần thiết là sắp xếp và lọc dữ liệu.
+- Bảng kết nối các ô trong một phạm vi và đưa chúng vào một cấu trúc cố định.
+- Các ô trong phạm vi bảng có cùng định dạng.
+LƯU Ý:  Bảng có thể được sử dụng để chuẩn bị dữ liệu cho biểu đồ và bảng tổng hợp.
++) Bảng cho phép các tùy chọn như sau:
+1.  Sắp xếp & Lọc
+2.  Định dạng
+3.  Tự động điền
+LƯU Ý:  Bảng có thể được chuyển đổi lại thành phạm vi .
+Ví dụ:  Định dạng một phạm vi thành một bảng sẽ cung cấp cho nó một hình thức mới với cấu trúc cố định. Bảng mở ra khả năng truy cập vào các chức năng mới như: lọc, tự động hóa và định dạng.
+https://www.w3schools.com/excel/img_excel_tables_1.png
+Ví dụ: (Chuyển đổi một phạm vi thành bảng)
+1.  Chọn phạm vi
+2.  Nhấp vào Insert(Chèn), sau đó là Bảng(Table) trên Ribbon
+3.  Nhấp vào OK
+https://www.w3schools.com/excel/img_excel_tables_2.png
+LƯU Ý:   Phạm vi ( A1:F22) đã có tiêu đề ở hàng 1. Bỏ chọn tùy chọn "Bảng của tôi có tiêu đề" cho phép bạn tạo tiêu đề chuyên dụng nếu bạn chưa có:  https://www.w3schools.com/excel/img_excel_tables_6.png
+==> Phạm vi hiện là cấu trúc bảng cố định và các tùy chọn mới như sắp xếp và lọc hiện đã được bật. Áp dụng bộ lọc sẽ duy trì mối quan hệ giữa các cột trong khi sắp xếp và lọc.
+
+@@@   EXCEL TABLE DESIGN
+- Việc chuyển đổi một phạm vi thành một bảng sẽ cho phép truy cập vào menu có tên "Thiết kế bảng":  https://www.w3schools.com/excel/img_excel_tables_7.png
+- Menu sẽ xuất hiện khi chọn một ô trong phạm vi của bảng.
++) Menu này có các tùy chọn và lệnh như:
+1.  Thay đổi kích thước
+2.  Xóa các bản sao
+3.  Chuyển đổi sang phạm vi
+3.  Tùy chọn kiểu (Hàng tổng, Hàng tiêu đề, Hàng có dải, v.v.)
+4.  Định dạng
+- Table name:  Excel đặt tên mặc định cho bảng như: Bảng 1, Bảng 2, Bảng 3, v.v.
+LƯU Ý:  Không thể đổi tên bảng trong phiên bản Excel trực tuyến.
++) Tên của bảng có thể được tìm thấy trong tab Thiết kế bảng(Table Design):  https://www.w3schools.com/excel/img_excel_tables_8.png
+1.  Chọn bảng
+2.  Nhấp vào menu Thiết kế bảng
+3.  Xem trường nhập tên
+LƯU Ý:  Biết tên bảng sẽ hữu ích khi bạn có nhiều bảng trong một bảng tính và tham chiếu đến chúng trong công thức.
+
+@@@  EXCEL TABLE RESIZING
+- Kích thước của bảng có thể thay đổi được.
+- Thay đổi kích thước là để tăng hoặc giảm phạm vi của bảng.
++) Có ba cách để thay đổi kích thước bảng
+1.  Lệnh thay đổi kích thước bảng
+2.  Kéo để thay đổi kích thước
+3.  Thêm tiêu đề
+LƯU Ý: Thay đổi kích thước sẽ tiếp tục định dạng và công thức. Điều này sẽ được đề cập trong chương sau.
+- Resize table command(Lệnh thay đổi kích thước bảng): Lệnh thay đổi kích thước bảng cho phép bạn thay đổi kích thước của bảng bằng cách nhập một phạm vi.
+Ví dụ bằng cách nhập A1:D10. (Lệnh này nằm trong thanh Ribbon bên dưới tab Thiết kế bảng):  https://www.w3schools.com/excel/img_excel_tables_9.png
++) Chuyển đổi phạm vi của bảng:
+1.  Chọn bảng
+2.  Nhấp vào menu thiết kế bảng(Table Design)
+3.  Nhấp vào lệnh Thay đổi kích thước bảng (Resize Table): https://www.w3schools.com/excel/img_excel_tables_9.png
+4. Nhấp vào trường nhập phạm vi:  https://www.w3schools.com/excel/img_excel_tables_13.png
+5.  Nhập vào phạm vi mới
+6.  Nhấp vào OK:  https://www.w3schools.com/excel/img_excel_tables_14.png
+
+- Drag to design(Kéo để thay đổi kích thước): Có thể thay đổi kích thước của bảng bằng cách kéo góc của bảng.
+LƯU Ý: Các ô nằm ngoài phạm vi bảng không còn được bao gồm trong bảng nữa. Kết nối giữa các ô do bảng tạo ra bị hỏng và chúng không còn định dạng bảng nữa.
+VÍ DỤ: Chúng ta hãy thử sắp xếp các Pokemon theo tên để xem điều gì sẽ xảy ra:
+1.  Nhấp vào tùy chọn bộ lọc trongA1
+2.  Sắp xếp theo Tăng dần (AZ):  https://www.w3schools.com/excel/img_excel_tables_18.png
+                                                       https://www.w3schools.com/excel/img_excel_tables_19.png
+Tùy chọn bộ lọc chỉ bao gồm Pokemon trong phạm vi bảng ( A1:A5). Kết nối đến các ô bên ngoài bảng bị ngắt.
+Chúng ta hãy thay đổi kích thước lần nữa, lần này lớn hơn ==> Chỉ cần kéo ra là xong.
+LƯU Ý: Nó sẽ không ghi đè tên cho các tiêu đề hiện có. Nó sẽ sử dụng giá trị được nhập vào ô tiêu đề.
+==> Tên tiêu đề có thể thay đổi được.
+1.  Nhấp đúp chuột
+2.  Xóa văn bản
+3. Nhập văn bản mới vào
+
+@@@  EXCEL REMOVING DUPLICATES
+- Excel có lệnh xóa dữ liệu trùng lặp trong bảng.
+LƯU Ý:  Bản sao là bản sao bổ sung của các giá trị.
+- Việc xóa các bản sao sẽ hữu ích khi dọn dẹp một tập dữ liệu và bạn không muốn bao gồm các bản sao.
+- Chức năng Xóa trùng lặp nằm trong thanh Ribbon bên dưới tab Thiết kế bảng:  https://www.w3schools.com/excel/img_excel_tables_24.png
+- Lệnh này cho phép bạn chỉ định cột mà bạn muốn tìm và xóa các mục trùng lặp. ==> Sau khi áp dụng, nó sẽ trả về số lượng giá trị đã xóa và số lượng giá trị duy nhất còn lại.
+LƯU Ý: Lệnh xóa trùng lặp sẽ không hỏi những bản sao nào cần xóa. Đảm bảo rằng lệnh không xóa dữ liệu hữu ích.
++) Chuyển đổi phạm vi thành bảng:
+1.  Chọn bảng:  https://www.w3schools.com/excel/img_excel_tables_26.png
+2.  Nhấp vào tab thiết kế bảng(Table Design)
+3.  Nhấp vào lệnh Xóa mục trùng lắp(Remove Duplicates)
+4.  Để lại tất cả các cột được chọn
+5.  Nhấp vào OK
+LƯU Ý:  Bỏ chọn một cột có nghĩa là các mục trùng lặp trong cột đó sẽ không được xóa:  https://www.w3schools.com/excel/img_excel_tables_29.png 
+                                                                                                                                                    https://www.w3schools.com/excel/img_excel_tables_30.png
+==> Lệnh này trả về số lượng bản sao được tìm thấy và loại bỏ cùng số lượng bản sao duy nhất còn lại.
+6. Nhấp vào OK:  https://www.w3schools.com/excel/img_excel_tables_31.png
+==> Lệnh remove duplicates đã xóa thành công 9 Pokemon trùng lặp khỏi phạm vi và bảng đã được thay đổi kích thước cho phù hợp. 3 giá trị còn lại là duy nhất.
+
+@@@ EXCEL CONVERTING A TABLE TO RANGE(Chuyển đổi một bảng thành phạm vi)
+- Bảng có thể được đảo ngược và chuyển đổi trở lại phạm vi.
+- Có thể chuyển đổi bảng thành phạm vi bằng cách chọn một ô trong phạm vi bảng và nhấp vào lệnh Chuyển đổi thành phạm vi(Convert To Range).
+- Lệnh chuyển đổi sang phạm vi nằm trong tab Thiết kế bảng(Table Design), trong nhóm Công cụ:  https://www.w3schools.com/excel/img_excel_tables_32.png
+VÍ DỤ: (Nhập hoặc sao chép các giá trị để làm theo ví dụ)
+https://www.w3schools.com/excel/img_excel_tables_33.png
++) Chuyển đổi phạm vi thành bảng:
+1.  Chọn một ô trong phạm vi bảng(A1:F16):  https://www.w3schools.com/excel/img_excel_tables_34.png
+2.  Nhấp vào tab Bảng thiết kế (Table Design)
+3.  Nhấp vào lệnh Chuyển đổi thành Phạm vi (Covert to Range):  https://www.w3schools.com/excel/img_excel_tables_36.png
+==> Bảng hiện đã được chuyển đổi thành một phạm vi và không còn các tùy chọn bảng khả dụng nữa.
+LƯU Ý: Định dạng ô được giữ nguyên trong phạm vi sau khi chuyển đổi.
+
+@@@ EXCEL TABLE STYLE(Kiểu bảng Excel)
+- Excel có nhiều kiểu có sẵn có thể áp dụng cho bảng.
+- Kiểu bảng là để thay đổi giao diện của bảng.
++) Có thể thay đổi thành:
+1.  Làm cho nó dễ đọc và dễ hiểu hơn
+2.  Làm cho nó trông đẹp hơn
+- Kiểu bảng là Xanh lam, Kiểu bảng là Trung bình 2 ( đây là giao diện mặc định):  https://www.w3schools.com/excel/img_excel_tables_36.png
++)  Excel có ba danh mục chính cho kiểu Bảng:
+1.  Ánh sáng; Màu sáng, nhiều khoảng trắng hơn
+2.  Trung bình; Màu trung bình, khoảng trắng trung bình
+3.  Tối; Màu tối, ít khoảng trắng hơn
+==> Kiểu bảng có thể được áp dụng trong một vài bước. (Co 3 kiểu: Dark, Medium, Light)
+LƯU Ý: Làm quen với Kiểu bảng. Hãy thử các tùy chọn khác nhau để xem chúng trông như thế nào.
+
+@@@ EXCEL CONDITIONAL FORMATTING(Định dạng có điều kiện của Excel)
+- Định dạng có điều kiện được sử dụng để thay đổi giao diện của các ô trong một phạm vi dựa trên các điều kiện bạn chỉ định .
+- Các điều kiện là các quy tắc dựa trên các giá trị số cụ thể hoặc văn bản phù hợp.
+=> Việc thay đổi giao diện của tế bào có thể làm nổi bật các điểm dữ liệu thú vị để phân tích.
++) Phiên bản Excel trên trình duyệt cung cấp một số điều kiện và giao diện tích hợp sẵn:  https://www.w3schools.com/excel/img_excel_cf_menu.png 
+LƯU Ý: Phiên bản Excel trên trình duyệt web chỉ cung cấp một số tùy chọn định dạng có điều kiện tích hợp sẵn.
+Ứng dụng Excel có tùy chọn tạo các quy tắc định dạng có điều kiện được tùy chỉnh hoàn toàn.
+VÍ DỤ về định dạng có điều kiện: Tại đây, giá trị Tốc độ của mỗi Pokémon được định dạng bằng Thang màu(Color scale):  https://www.w3schools.com/excel/img_excel_cf_intro.png
+LƯU Ý:  Excel có nhiều thang màu khác để lựa chọn.
+VÍ DỤ về định dạng thang màu: Đánh dấu giá trị Tốc độ của từng Pokemon bằng định dạng có điều kiện theo thang màu.
++) Định dạng có điều kiện, từng bước một:
+1.  Chọn phạm vi giá trị Tốc độ C2:C9    https://www.w3schools.com/excel/img_excel_cf_intro3.png
+2.  Nhấp vào biểu tượng Định dạng có điều kiện(Conditional Formatting) trong Ribbon, từ menu Trang chủ
+3.  Chọn Thang màu(Color Scales) từ menu thả xuống
+    - Có 12 tùy chọn thang màu với nhiều biến thể màu sắc khác nhau.
+    - Màu ở đầu biểu tượng sẽ áp dụng cho các giá trị cao nhất.
+4.  Nhấp vào biểu tượng "Thang màu xanh lá cây - vàng - đỏ"
+=> Bây giờ, các ô giá trị Tốc độ sẽ có nền màu nổi bật:  https://www.w3schools.com/excel/img_excel_cf_intro.png
+- Màu xanh lá cây đậm được sử dụng cho các giá trị cao nhất và màu đỏ đậm cho các giá trị thấp nhất.
+- Charizard có giá trị Tốc độ cao nhất (100) và Squirtle có giá trị Tốc độ thấp nhất (43).
+- Tất cả các tế bào trong phạm vi này dần dần đổi màu từ xanh lá cây, vàng, cam, rồi đỏ.
+
+@@@ Excel Highlight Cell Rules
++) Làm nổi bật các quy tắc ô
+Highlight Cell Rules là một loại định dạng có điều kiện được tạo sẵn trong Excel, dùng để thay đổi giao diện của các ô trong một phạm vi dựa trên các điều kiện bạn chỉ định .
+Các điều kiện là các quy tắc dựa trên các giá trị số được chỉ định, văn bản khớp, ngày dương lịch hoặc các giá trị trùng lặp và duy nhất.
+Sau đây là phần Quy tắc tô sáng ô của menu định dạng có điều kiện:  https://www.w3schools.com/excel/img_excel_hcr_menu.png
++) Tùy chọn giao diện
++) Phiên bản Excel trên trình duyệt web cung cấp các tùy chọn giao diện sau cho các ô được định dạng có điều kiện:
+1.  Tô màu đỏ nhạt với văn bản màu đỏ đậm
+2.  Tô màu vàng với văn bản màu vàng đậm
+3.  Tô màu xanh lá cây với văn bản màu xanh lá cây đậm
+4.  Điền màu đỏ nhạt
+5.  Văn bản màu đỏ
+6.  Đường viền đỏ
+Các tùy chọn trông như thế nào trong bảng tính:   https://www.w3schools.com/excel/img_excel_hcr_options.png
++) Các loại quy tắc ô
+  +) Excel cung cấp các loại quy tắc ô sau:
+1.  Lớn hơn...
+2.  Ít hơn...
+3.  Giữa...
+4.  Bằng với...
+5.  Văn bản có chứa...
+6.  Một ngày đang diễn ra...
+7.  Giá trị trùng lặp/duy nhất
+
+- Ví dụ về quy tắc tô sáng ô
+   Quy tắc tô sáng ô "Bằng với..." sẽ tô sáng một ô bằng một trong các tùy chọn giao diện dựa trên giá trị ô bằng với giá trị bạn chỉ định.
+   Giá trị được chỉ định có thể là một số cụ thể hoặc một văn bản cụ thể.
+Chọn phạm vi C2:H8cho tất cả các giá trị thống kê:  https://www.w3schools.com/excel/img_excel_hcr_intro2.png
+Nhấp vào biểu tượng Định dạng có điều kiện trong ribbon, từ menu Trang chủ
+Chọn Tô sáng Quy tắc ô từ menu thả xuống
+Chọn Bằng... từ menu:  https://www.w3schools.com/excel/img_excel_hcr_eq_menu.png
+Thao tác này sẽ mở hộp thoại nơi bạn có thể chỉ định giá trị và tùy chọn giao diện.
+Nhập 48 vào trường nhập liệu
+Chọn tùy chọn giao diện "Vàng tô với văn bản màu vàng đậm" từ menu thả xuống:  https://www.w3schools.com/excel/img_excel_hcr_intro3.png
+Bây giờ, các ô có giá trị bằng "48" sẽ được tô sáng màu vàng:  https://www.w3schools.com/excel/img_excel_hcr_intro4.png
+==> Tất cả các giá trị chỉ số của Ditto đều là 48 nên chúng được đánh dấu nổi bật.
+LƯU Ý:  Bạn có thể xóa Quy tắc tô sáng ô bằng Quản lý quy tắc .
+
+@@@ Excel HCR - Greater Than
+- Highlight Cell Rules là một loại định dạng có điều kiện được tạo sẵn trong Excel, dùng để thay đổi giao diện của các ô trong một phạm vi dựa trên các điều kiện bạn chỉ định.
+Lớn hơn...   là một trong những lựa chọn cho điều kiện này.
++) Sau đây là phần Quy tắc tô sáng ô của menu định dạng có điều kiện:  https://www.w3schools.com/excel/img_excel_hcr_menu.png
+- Quy tắc tô sáng ô - Ví dụ lớn hơn
+    - Quy tắc tô sáng ô "Lớn hơn..." sẽ tô sáng một ô bằng một trong các tùy chọn giao diện dựa trên giá trị ô lớn hơn giá trị bạn chỉ định.
+    - Giá trị được chỉ định thường là một con số, nhưng nó cũng có thể áp dụng với giá trị văn bản.
+Trong ví dụ này, giá trị được chỉ định sẽ là "65":   https://www.w3schools.com/excel/img_excel_hcr_intro.png
+Bạn có thể chọn bất kỳ phạm vi nào để áp dụng Quy tắc tô sáng ô. Có thể là một vài ô, một cột, một hàng hoặc kết hợp nhiều ô, hàng và cột.
+Hãy áp dụng quy tắc này vào các giá trị HP.
+"Lớn hơn..." Tô sáng Quy tắc ô, từng bước một:
+1.  Chọn phạm vi C2:C8cho các giá trị HP:  https://www.w3schools.com/excel/img_excel_cf_gt.png
+2.  Nhấp vào biểu tượng Định dạng có điều kiện trong ruy-băng, từ menu Trang chủ
+3.  Chọn Tô sáng Quy tắc ô từ menu thả xuống
+4.  Chọn Lớn hơn... từ menu:   https://www.w3schools.com/excel/img_excel_hcr_gt_menu.png
+==> Thao tác này sẽ mở hộp thoại nơi bạn có thể chỉ định giá trị và tùy chọn giao diện.
+5.  Nhập  65 vào trường nhập liệu
+6.  Chọn tùy chọn giao diện "Tô màu xanh lá cây với văn bản màu xanh lá cây đậm" từ menu thả xuống:  Chọn tùy chọn giao diện "Tô màu xanh lá cây với văn bản màu xanh lá cây đậm" từ menu thả xuống: Chọn tùy chọn giao diện "Tô màu xanh lá cây với văn bản màu xanh lá cây đậm" từ menu thả xuống
+https://www.w3schools.com/excel/img_excel_cf_gt2.png
+Bây giờ, các ô có giá trị lớn hơn "65" sẽ được tô sáng màu xanh lá cây:  https://www.w3schools.com/excel/img_excel_cf_gt3.png  
+==> Gyarados, Lapras và Vaporeon có giá trị HP lớn hơn 65 nên chúng được đánh dấu nổi bật.
+LƯU Ý:  Giá trị HP của Jolteon là 65 nhưng không được đánh dấu vì quy tắc không bao gồm giá trị được chỉ định.
+LƯU Ý:  Bạn có thể xóa Quy tắc tô sáng ô bằng Quản lý quy tắc.
+
++) ÁP DỤNG ĐỐI VỚI GIÁ TRỊ TÊN
+   +)  "Lớn hơn..."    Tô sáng Quy tắc ô, từng bước một:
+1.  Chọn phạm vi A2:A8cho giá trị Tên:   https://www.w3schools.com/excel/img_excel_cf_gt4.png
+2.  Nhấp vào biểu tượng Định dạng có điều kiện trong Ribbon, từ menu Trang chủ
+3.  Chọn Tô sáng Quy tắc ô từ menu thả xuống
+4.  Chọn  Lớn hơn...   từ menu:  https://www.w3schools.com/excel/img_excel_hcr_gt_menu.png
+==> Thao tác này sẽ mở hộp thoại nơi bạn có thể chỉ định giá trị và tùy chọn giao diện.
+5.  Nhập Gyaradosvào trường nhập liệu
+6.  Chọn tùy chọn giao diện "Vàng tô với văn bản màu vàng đậm" từ menu thả xuống:  https://www.w3schools.com/excel/img_excel_cf_gt5.png
+Bây giờ, các ô có giá trị văn bản sau trong bảng chữ cái sau "Gyarados" sẽ được tô sáng màu vàng:
+https://www.w3schools.com/excel/img_excel_cf_gt6.png
+Magikarp bắt đầu bằng chữ "M", Lapras bắt đầu bằng chữ "L", Vaporeon bắt đầu bằng chữ "V" và Jolteon bắt đầu bằng chữ "J".
+"M", "L", "V" và "J" đều đứng sau "G", là chữ cái bắt đầu trong bảng chữ cái Gyarados, vì vậy tất cả các chữ cái này đều được đánh dấu.
+? Nhưng còn các chữ cái còn lại trong giá trị văn bản thì sao ?
+Hãy cùng xem điều gì sẽ xảy ra nếu chúng ta thêm một Pokemon hư cấu có tên mới:   https://www.w3schools.com/excel/img_excel_cf_gt7.png
+    Lưu ý rằng "Gzarados" hư cấu được tô sáng.
+Điều kiện Excel kiểm tra từng chữ cái trong giá trị văn bản được chỉ định từ trái sang phải.
+Vì chữ "z" trong "G z arados" xuất hiện sau chữ "y" trong "G y arados" trong bảng chữ cái nên chữ này được coi là Lớn hơn và được đánh dấu.
+
+@@@ Excel HCR - Less Than 
+# Cũng tương tự như more than nhưng cái khác nhau ở đây là    NHỎ HƠN      .
+
+@@@ Excel HCR - Equal To
+- Đơn giản thôi: Đối với số ghi dùng      Equal to    thì nó sẽ lọc ra số hoặc những con số bằng nhau với con số mình đưa ra.
+                           Đối với văn bản dùng   Equal to    để lọc ra những văn bản giống nhau đến chính xác nhất dù là nhỏ nhất.
+
+@@@ Excel HCR - Text That Contains
+- Highlight Cell Rules là một loại định dạng có điều kiện được tạo sẵn trong Excel, dùng để thay đổi giao diện của các ô trong một phạm vi dựa trên các điều kiện bạn chỉ định .
+   Văn bản chứa...    là một trong các tùy chọn cho điều kiện này.
++) Sau đây là phần Quy tắc tô sáng ô của menu định dạng có điều kiện:  https://www.w3schools.com/excel/img_excel_hcr_menu.png
+
++) Quy tắc tô sáng ô - Văn bản chứa ví dụ (có văn bản)
+- Quy tắc tô sáng ô "Văn bản có chứa..." sẽ tô sáng một ô bằng một trong các tùy chọn giao diện dựa trên một phần giá trị ô chứa giá trị bạn chỉ định.
+- Giá trị được chỉ định thường là văn bản, nhưng cũng có thể áp dụng với giá trị số.
+- Trong ví dụ này, giá trị được chỉ định sẽ là "Pidge":  https://www.w3schools.com/excel/img_excel_cf_ttc.png
+Bạn có thể chọn bất kỳ phạm vi nào để áp dụng Quy tắc tô sáng ô. Có thể là một vài ô, một cột, một hàng hoặc kết hợp nhiều ô, hàng và cột.
+Hãy áp dụng quy tắc này cho các giá trị Tên.
++)    "Văn bản có chứa..."   Tô sáng ô theo từng bước:
+1.  Chọn phạm vi A2:A8cho các giá trị Tên
+2.  Nhấp vào biểu tượng Định dạng có điều kiện trong Ribbon, từ menu Trang chủ
+3.  Chọn Tô sáng Quy tắc ô từ menu thả xuống
+4.  Chọn Văn bản có chứa... từ menu:  https://www.w3schools.com/excel/img_excel_hcr_ttc_menu.png
+==> Thao tác này sẽ mở hộp thoại nơi bạn có thể chỉ định giá trị và tùy chọn giao diện.
+5.  Nhập    Pidge   vào trường nhập liệu
+6.  Chọn tùy chọn giao diện "Vàng tô với văn bản màu vàng đậm" từ menu thả xuống:  https://www.w3schools.com/excel/img_excel_cf_ttc3.png
+==> Bây giờ, các ô có giá trị Văn bản chứa "Pidge" sẽ được tô sáng màu vàng:  https://www.w3schools.com/excel/img_excel_cf_ttc4.png 
+==> Các tên "Pidgey", "Pidgeot" và "Pidgeotto" đều bắt đầu bằng "Pidge", vì vậy tất cả các ô này đều được tô sáng.
+LƯU Ý:  Quy tắc Văn bản chứa(text that contains...) có hiệu lực với bất kỳ phần nào của giá trị ô. (có thể là văn bản hoặc số)
+
+@@@ Excel HCR - A Date Occurring(Ngày xảy ra)
+- Ngày xảy ra...(A Date Occurring...)  là một trong những lựa chọn cho tình trạng này.
++) Sau đây là phần Quy tắc tô sáng ô của menu định dạng có điều kiện:  https://www.w3schools.com/excel/img_excel_hcr_menu.png
+
+- Quy tắc tô sáng ô - Ví dụ về ngày xảy ra
+    - Quy tắc tô sáng ô "Ngày xảy ra..." sẽ tô sáng một ô bằng một trong các tùy chọn giao diện dựa trên giá trị ô theo khung thời gian đã chỉ định.
++)  Khung thời gian có thể là:
+1.  Hôm qua
+2.  Hôm nay
+3.  Ngày mai
+4.  Trong 7 ngày qua
+5.  Tuần trước
+6.  Tuần này
+7.  Tuần tới
+8.  Tháng trước
+9.  Tháng này
+10.  Tháng tới
+
+- Trong ví dụ này, khung thời gian được chỉ định sẽ là "tháng tới":  https://www.w3schools.com/excel/img_excel_cf_ado.png
+ Bạn có thể chọn bất kỳ phạm vi nào để áp dụng Quy tắc tô sáng ô. Có thể là một vài ô, một cột, một hàng hoặc kết hợp nhiều ô, hàng và cột.
+Hãy áp dụng quy tắc này vào các giá trị Ngày sinh.
++)  "Ngày xảy ra..." Tô sáng quy tắc ô, từng bước một:
+1.  Chọn phạm vi C2:C19cho các giá trị Sinh nhật:  https://www.w3schools.com/excel/img_excel_cf_ado2.png
+2.  Nhấp vào biểu tượng Định dạng có điều kiện trong Ribbon, từ menu Trang chủ
+3.  Chọn Tô sáng Quy tắc ô từ menu thả xuống
+4.  Chọn Ngày diễn ra...(A Date Occurring...) từ menu
+==> hao tác này sẽ mở hộp thoại nơi bạn có thể chỉ định giá trị và tùy chọn giao diện.
+5.  Chọn "Tháng tới"(Next Month) từ menu thả xuống
+6.  Chọn tùy chọn giao diện "Vàng tô với văn bản màu vàng đậm" từ menu thả xuống:  https://www.w3schools.com/excel/img_excel_cf_ado3.png
+==> Bây giờ, các ô có giá trị A Ngày xảy ra vào tháng tới sẽ được tô sáng màu vàng:
+LƯU Ý:  Trong ví dụ này, tháng tiếp theo là tháng 9.
+https://www.w3schools.com/excel/img_excel_cf_ado4.png
+-> Turtwig, Chimchar, Piplup, Snivy, Tepig và Oshawott đều có sinh nhật vào tháng 9 nên ô của họ được đánh dấu.
+LƯU Ý:   Bạn có thể xóa Quy tắc tô sáng ô bằng Quản lý quy tắc.
+
+@@@  Excel HCR - Duplicate and Unique Values(Giá trị trùng lặp và duy nhất)
+- Duplicate Values.. là một trong các tùy chọn cho điều kiện này và có thể kiểm tra cả giá trị trùng lặp và duy nhất.
++) Sau đây là phần Quy tắc tô sáng ô của menu định dạng có điều kiện:  https://www.w3schools.com/excel/img_excel_hcr_menu.png
++) VÍ DỤ giá trị trùng lặp (Duplicate):
+https://www.w3schools.com/excel/img_excel_cf_duv.png
+https://www.w3schools.com/excel/img_excel_cf_duv2.png
+https://www.w3schools.com/excel/img_excel_hcr_duv_menu.png
+https://www.w3schools.com/excel/img_excel_cf_duv3.png
+https://www.w3schools.com/excel/img_excel_cf_duv4.png
+LƯU Ý:  Bạn có thể xóa Quy tắc tô sáng ô bằng Quản lý quy tắc(Manage Rules).
+
++) VÍ DỤ giá trị duy nhất (unique):
+https://www.w3schools.com/excel/img_excel_cf_duv.png
+https://www.w3schools.com/excel/img_excel_cf_duv2.png
+https://www.w3schools.com/excel/img_excel_hcr_duv_menu.png
+https://www.w3schools.com/excel/img_excel_cf_duv5.png
+https://www.w3schools.com/excel/img_excel_cf_duv6.png
+LƯU Ý:  Bạn có thể xóa các mục trùng lặp không mong muốn khỏi bảng bằng chức năng Xóa mục trùng lặp(Removing Duplicate Function) .
+
+@@@  Excel Top/Bottom Rules
++) Top/Bottom Rules: https://www.w3schools.com/excel/img_excel_tbr_menu.png
+    +) Phiên bản Excel trên trình duyệt web cung cấp các tùy chọn giao diện sau cho các ô được định dạng có điều kiện:
+1.  Tô màu đỏ nhạt với văn bản màu đỏ đậm
+2.  Tô màu vàng với văn bản màu vàng đậm
+3.  Tô màu xanh lá cây với văn bản màu xanh lá cây đậm
+4.  Điền màu đỏ nhạt
+5.  Văn bản màu đỏ
+6.  Đường viền đỏ
+Các tùy chọn trông như thế nào trong bảng tính:   https://www.w3schools.com/excel/img_excel_hcr_options.png
+LƯU Ý:  Số lượng mục mặc định là 10, nhưng bạn có thể chỉ định bất kỳ số nguyên nào lên đến 1000 để làm nổi bật Mục trên cùng/Dưới cùng.
+https://www.w3schools.com/excel/img_excel_cf_tbr.png
+https://www.w3schools.com/excel/img_excel_cf_tbr2.png
+https://www.w3schools.com/excel/img_excel_tbr_t10_menu.png
+https://www.w3schools.com/excel/img_excel_cf_tbr3.png
+Bây giờ, 10 ô có giá trị cao nhất sẽ được tô sáng màu xanh lá cây:  https://www.w3schools.com/excel/img_excel_cf_tbr4.png
+==> Tuyệt! Bây giờ, 10 giá trị Tốc độ hàng đầu đã được xác định một cách dễ dàng.
+Hãy thử làm tương tự với 10 giá trị Tốc độ dưới cùng.
+LƯU Ý:  Có thể áp dụng nhiều quy tắc cho cùng một phạm vi.
+https://www.w3schools.com/excel/img_excel_cf_tbr5.png
+? Lưu ý rằng thực tế có 11 mục được đánh dấu màu đỏ. Tại sao lại như vậy ? 
+Hãy sắp xếp bảng theo giá trị Tốc độ giảm dần để tìm ra manh mối:  https://www.w3schools.com/excel/img_excel_cf_tbr6.png
+==> Chúng ta có thể thấy rằng cả Pidgey và Nidorina đều có Tốc độ là 56. Vì vậy, họ hòa nhau ở vị trí thứ 10 về giá trị thấp nhất.
+LƯU Ý:  Khi sử dụng định dạng có điều kiện Top/Bottom 10... , các giá trị giống nhau sẽ được đánh dấu.
+
++) 10% trên cùng/dưới cùng( Top 10% , Bottom 10%)
+https://www.w3schools.com/excel/img_excel_cf_tbr7.png
+Đầu tiên chúng ta hãy áp dụng quy tắc 10% dưới cùng... vào các giá trị Tốc độ.:  https://www.w3schools.com/excel/img_excel_cf_tbr8.png
+  Nhấp vào biểu tượng Định dạng có điều kiện trong Ribbon, từ menu Trang chủ
+  Chọn Quy tắc trên cùng/dưới cùng từ menu thả xuống
+  Chọn 10% dưới cùng... từ menu:  https://www.w3schools.com/excel/img_excel_tbr_b10p_menu.png
+  ==> Thao tác này sẽ mở hộp thoại nơi bạn có thể chỉ định giá trị và tùy chọn giao diện.
+  Để lại giá trị mặc định   10  trong trường nhập
+  Chọn tùy chọn giao diện "Nhuộm màu đỏ nhạt với văn bản màu đỏ đậm" từ menu thả xuống:  https://www.w3schools.com/excel/img_excel_cf_tbr10.png
+LƯU Ý rằng có 3 ô được tô sáng.  Có 30 ô trong phạm vi đó, vì vậy 10% trong số đó là 3 ô.
+LƯU Ý:  Số ô sẽ được làm tròn xuống số nguyên gần nhất dựa trên phần trăm.
+Ví dụ:
+6% của 30 là 1,8, sẽ được làm tròn xuống thành 1 ô
+7% của 30 là 2,1, sẽ được làm tròn xuống còn 2 ô
+LƯU Ý:  Bạn có thể xóa Quy tắc tô sáng ô bằng Quản lý quy tắc(Manage Rules).
+
+@@@ Excel Above and Below Average Rules(trên và dưới mức trung bình của Excel)
+https://www.w3schools.com/excel/img_excel_tbr_menu.png
+
++) Tùy chọn giao diện
+      +) Phiên bản Excel trên trình duyệt web cung cấp các tùy chọn giao diện sau cho các ô được định dạng có điều kiện:
+1.  Tô màu đỏ nhạt với văn bản màu đỏ đậm
+2.  Tô màu vàng với văn bản màu vàng đậm
+3. Tô màu xanh lá cây với văn bản màu xanh lá cây đậm
+4.  Điền màu đỏ nhạt
+5.  Văn bản màu đỏ
+6.  Đường viền đỏ
+https://www.w3schools.com/excel/img_excel_hcr_options.png
++) Trên và dưới mức trung bình(Above and under Average Rules)
+- Quy tắc "Trên trung bình" sẽ làm nổi bật các ô có một trong các tùy chọn giao diện dựa trên giá trị ô cao hơn giá trị trung bình trong một phạm vi.
+-LƯU Ý:  Bạn có thể sử dụng Excel để tính giá trị trung bình của một phạm vi, như trong dữ liệu ví dụ bên dưới:
+https://www.w3schools.com/excel/img_excel_cf_aba.png
+LƯU Ý:  Hàng giá trị trung bình được tách khỏi dữ liệu bằng đường viền trực quan. Kiểm tra cách thêm điều này trong chương đường viền định dạng.
+1.  Chọn phạm vi C2:C11cho các giá trị HP
+https://www.w3schools.com/excel/img_excel_cf_aba2.png
+2.  Nhấp vào biểu tượng Định dạng có điều kiện trong Ribbon, từ menu Trang chủ
+3.  Chọn Quy tắc trên cùng/dưới cùng từ menu thả xuống
+4.  Chọn Trên trung bình từ menu:  https://www.w3schools.com/excel/img_excel_aba_menu.png
+5.  Chọn tùy chọn giao diện "Tô màu xanh lá cây với văn bản màu xanh lá cây đậm" từ menu thả xuống:  Chọn tùy chọn giao diện "Tô màu xanh lá cây với văn bản màu xanh lá cây đậm" từ menu thả xuống
+https://www.w3schools.com/excel/img_excel_cf_aba3.png
+Bây giờ, các ô có giá trị HP cao hơn mức trung bình (lớn hơn 77,2) sẽ được đánh dấu màu xanh lá cây:
+https://www.w3schools.com/excel/img_excel_cf_aba4.png
+LƯU Ý:  Có thể áp dụng nhiều quy tắc cho cùng một phạm vi.
+Bây giờ, các giá trị dưới mức trung bình cũng được đánh dấu:   https://www.w3schools.com/excel/img_excel_cf_aba5.png
+
+LƯU Ý rằng có nhiều giá trị dưới trung bình hơn giá trị trên trung bình. Tại sao lại như vậy?
+Số lượng ô có giá trị trên hoặc dưới mức trung bình trong một phạm vi sẽ phụ thuộc vào giá trị thực tế trong phạm vi đó.
+https://www.w3schools.com/excel/img_excel_cf_aba6.png
+    Wigglytuffest hư cấu có 1000 HP, giúp tăng giá trị trung bình lên tới hơn 161.
+     Hiện tại, chỉ có Wigglytuffest có chỉ số HP cao hơn mức trung bình, còn mọi Pokemon khác đều có chỉ số HP thấp hơn mức trung bình.
+
+LƯU Ý:  Loại giá trị trung bình này được gọi là giá trị trung bình cộng(mean).
+
+@@@  Excel Data Bars(Thanh dữ liệu)
+- Thanh dữ liệu(Data Bars) là loại định dạng có điều kiện được tạo sẵn trong Excel, dùng để thêm thanh màu vào các ô trong một phạm vi để biểu thị giá trị của ô đó lớn như thế nào so với các giá trị khác.
+https://www.w3schools.com/excel/img_excel_db_menu.png
+
++) Ví Dụ về Thanh Dữ Liệu(Data Bars):
+LƯU Ý: Kích thước của Thanh Dữ liệu phụ thuộc vào giá trị ô nhỏ nhất và lớn nhất trong phạm vi.
+"Thanh dữ liệu" từng bước một:
+1.  Chọn phạm vị C2:C10 cho các giá trị tốc độ(Speed): https://www.w3schools.com/excel/img_excel_cf_db2.png
+2.  Nhấp vào biểu tượng Định dạng có điều kiện trong Ribbon, từ menu Trang chủ
+3.  Chọn Thanh dữ liệu(Data Bars) từ menu thả xuống
+4.  Chọn tùy chọn màu "Thanh dữ liệu xanh" từ menu Tô màu chuyển sắc:  https://www.w3schools.com/excel/img_excel_db_menu2.png
+LƯU Ý: Cả Gradient Fill và Solid Fill đều hoạt động theo cùng một cách. Sự khác biệt duy nhất giữa chúng và các tùy chọn màu sắc là về mặt thẩm mỹ(aesthetic).
+Bây giờ, tất cả các ô giá trị Tốc độ đều có thanh màu xanh lá cây hiển thị giá trị đó lớn như thế nào so với các giá trị khác trong phạm vi:  https://www.w3schools.com/excel/img_excel_cf_db3.png 
+  Electrode có giá trị cao nhất là 140, do đó thanh sẽ lấp đầy toàn bộ ô.
+  Các thanh khác được chia tỷ lệ theo giá trị cao nhất và mặc định là 0.
+  Exeggcute có giá trị thấp nhất là 40, vì vậy đây là thanh ngắn nhất. Tuy nhiên, nó lớn hơn 0, vì vậy vẫn có một thanh nhỏ.
+
++) Hãy xem điều gì sẽ xảy ra nếu chúng ta thêm một Pokemon hư cấu có giá trị Tốc độ là 0: https://www.w3schools.com/excel/img_excel_cf_db4.png
+   Neutrinode hư cấu có giá trị Tốc độ là 0, do đó đây trở thành thanh "tối thiểu(minimize)" vô hình.
+
++) Hãy xem điều gì sẽ xảy ra nếu chúng ta thêm một Pokemon hư cấu khác có giá trị Tốc độ âm:  https://www.w3schools.com/excel/img_excel_cf_db5.png
+    Bây giờ, Positrode hư cấu có giá trị Tốc độ thấp nhất là -140, do đó đây trở thành thanh "tối thiểu(minimize)" vô hình.
+LƯU Ý rằng tất cả các thanh khác hiện đã được điều chỉnh theo mức tối thiểu mới (-140).
+    Giá trị Tốc độ 0 của Neutrino hiện nằm giữa -140 và 140, do đó ô có một thanh chiếm một nửa ô. 
+    Điện cực vẫn có giá trị Tốc độ cao nhất là 140, do đó thanh này vẫn lấp đầy toàn bộ cell.
+LƯU Ý: Bạn có thể xóa Quy tắc tô sáng ô bằng Quản lý quy tắc.
+
+@@@ EXCEL COLOUR SCALES
+- Thang màu là loại định dạng có điều kiện được thiết kế sẵn trong Excel, dùng để tô sáng các ô trong một phạm vi nhằm chỉ ra giá trị của ô đó lớn như thế nào khi so sánh với các giá trị khác trong phạm vi đó.
+- Sau đây là phần Thang màu của menu định dạng có điều kiện: https://www.w3schools.com/excel/img_excel_cf_intro4.png
+"Thang màu(Colour Scales)" từng bước một:
+1.  Chọn phạm vi giá trị Tốc độ C2:C8:  https://www.w3schools.com/excel/img_excel_cf_cs2.png
+2.  Nhấp vào biểu tượng Định dạng có điều kiện trong Ribbon, từ menu Trang chủ
+3.  Chọn Thang màu(Colour Scale) từ menu thả xuống: https://www.w3schools.com/excel/img_excel_cf_intro4.png 
+Có 12 tùy chọn thang màu với nhiều biến thể màu sắc khác nhau.
+Màu ở đầu biểu tượng sẽ áp dụng cho các giá trị cao nhất.
+4.  Nhấp vào biểu tượng "Thang màu xanh lá cây - vàng - đỏ":  https://www.w3schools.com/excel/img_excel_cf_intro5.png
+Bây giờ, các ô giá trị Tốc độ sẽ có nền màu nổi bật:  https://www.w3schools.com/excel/img_excel_cf_cs3.png
+  Màu xanh lá cây đậm được sử dụng cho các giá trị cao nhất và màu đỏ đậm cho các giá trị thấp nhất.
+  Rapidash có giá trị Tốc độ cao nhất (105) và Slowpoke có giá trị Tốc độ thấp nhất (15).
+  Tất cả các tế bào trong phạm vi này dần dần đổi màu từ xanh lá cây, vàng, cam, rồi đỏ.
+LƯU Ý:  Định dạng màu sắc phụ thuộc vào giá trị ô nhỏ nhất và lớn nhất trong phạm vi.
+Hãy cùng xem điều gì sẽ xảy ra nếu chúng ta thêm một Pokemon hư cấu có giá trị Tốc độ thậm chí còn chậm hơn Slowpoke: https://www.w3schools.com/excel/img_excel_cf_cs4.png
+   Hiện tại, Slowestpoke hư cấu có giá trị Tốc độ thấp nhất là 1, được đánh dấu bằng màu đỏ đậm.
+LƯU Ý rằng màu sắc của giá trị Tốc độ của Slowpoke hiện được tô sáng màu cam thay vì màu đỏ đậm.
+Hãy cùng xem điều gì sẽ xảy ra nếu chúng ta thêm một Pokemon hư cấu khác nhanh hơn bất kỳ Pokemon nào khác: https://www.w3schools.com/excel/img_excel_cf_cs5.png
+  Fastestpoke hư cấu có giá trị Tốc độ cao hơn (200) so với bất kỳ Pokemon nào khác và được đánh dấu bằng màu xanh lá cây đậm.
+  Giá trị Tốc độ 105 của Rapidash không còn là giá trị cao nhất nữa và được đánh dấu bằng màu xanh lá cây nhạt hơn.
+  LƯU Ý rằng giá trị Tốc độ của các Pokemon khác cũng thay đổi vì giá trị cao nhất trong phạm vi bây giờ là 200 thay vì 105.
+LƯU Ý Bạn có thể xóa Quy tắc tô sáng ô bằng Quản lý quy tắc.
+
+@@@ EXCEL ICON SETS(Bộ biểu tượng)
+LƯU Ý Bộ biểu tượng có thể được sử dụng cùng với các quy tắc định dạng có điều kiện khác.
+
++) Tùy chọn bộ biểu tượng 
+Excel có một số bộ biểu tượng khác nhau, được sắp xếp như sau:
+Hướng(Directional):  https://www.w3schools.com/excel/img_excel_cf_is_d.png
+Hình dạng(Shapes):  https://www.w3schools.com/excel/img_excel_cf_is_s.png
+Các chỉ số(Indicators):  https://www.w3schools.com/excel/img_excel_cf_is_i.png
+Xếp hạng(Ratings):  https://www.w3schools.com/excel/img_excel_cf_is_r.png
+
++) Icon Set Formatting Example
+"Icon Sets" từng bước một:
+1.  Chọn phạm vi giá trị Tốc độC2:C10:  https://www.w3schools.com/excel/img_excel_cf_is2.png
+2.  Nhấp vào biểu tượng Định dạng có điều kiện trong Ribbon, từ menu Trang chủ
+3.  Chọn Bộ biểu tượng từ menu thả xuống
+4.  Nhấp vào tùy chọn "3 đèn giao thông (không viền)":  https://www.w3schools.com/excel/img_excel_cf_is_menu.png
+Bây giờ, các ô giá trị Tốc độ sẽ có biểu tượng cho biết giá trị này lớn như thế nào so với các giá trị khác trong phạm vi:  https://www.w3schools.com/excel/img_excel_cf_is3.png
+==> Đèn giao thông màu xanh lá cây được sử dụng cho các giá trị cao nhất, màu vàng cho các giá trị trung bình và màu đỏ cho các giá trị thấp nhất.
+Excel tự động tính toán và chọn giá trị nào sẽ có biểu tượng đèn giao thông màu nào.
+LƯU Ý: Bạn có thể xóa Quy tắc tô sáng ô bằng Quản lý quy tắc.
+
+@@@ EXCEL MANAGE RULES(Quản lí quy tắc)
+- Các quy tắc Định dạng có điều kiện có thể được quản lý và xóa bằng các tính năng Xóa quy tắc và Quản lý quy tắc .
+Sau đây là phần Xóa quy tắc của menu định dạng có điều kiện:  https://www.w3schools.com/excel/img_excel_cf_clear_rules_menu.png
+=> Bạn có thể xóa tất cả các quy tắc khỏi một phạm vi ô đã chọn hoặc khỏi toàn bộ bảng tính bằng cách sử dụng tùy chọn menu Xóa quy tắc .
+
++) Định dạng có điều kiện - Ví dụ về quản lí quy tắc
+- Bạn cũng có thể sử dụng tùy chọn menu Quản lý quy tắc để xóa các quy tắc định dạng có điều kiện.
+- Hãy loại bỏ quy tắc Thang màu(Colour Scale) được áp dụng cho tất cả các giá trị Stat: https://www.w3schools.com/excel/img_excel_cf_manage_rules.png
+1.  Chọn phạm vi C2:H9
+2.  Chọn tùy chọn Quản lý quy tắc(Manage Rules) từ menu Định dạng có điều kiện trong menu Trang chủ:  https://www.w3schools.com/excel/img_excel_cf_manage_rules_menu.png
+Hộp này sẽ xuất hiện ở phía bên phải bảng tính của bạn:  https://www.w3schools.com/excel/img_excel_cf_manage_rules_box.png
+Thao tác này sẽ hiển thị tất cả các quy tắc đang hoạt động được áp dụng cho phạm vi đã chọn.
+Nó cũng sẽ chỉ ra ô nào được áp dụng quy tắc. Trong ví dụ này, đó là C2:H9
+LƯU Ý: Trong phiên bản Excel trên trình duyệt web, điều duy nhất có thể quản lý được là xóa các quy tắc:  https://www.w3schools.com/excel/img_excel_cf_manage_rules_box2.png
+  Nhấp vào biểu tượng thùng rác sẽ xóa một quy tắc cụ thể.
+https://www.w3schools.com/excel/img_excel_cf_manage_rules2.png
+==> Bây giờ các ô không còn định dạng có điều kiện nữa.
+
+@@@  EXCEL CHARTS(Biểu đồ)
+- Biểu đồ là hình ảnh trực quan của dữ liệu, giúp dữ liệu dễ hiểu hơn.
++) Các biểu đồ thường được sử dụng là:
+1.  Biểu đồ hình tròn
+2.  Biểu đồ cột
+3.  Biểu đồ đường
+=> Mỗi loại dữ liệu được sử dụng các biểu đồ khác nhau.
+LƯU Ý: Biểu đồ còn được gọi là đồ thị và hình ảnh trực quan.
+https://www.w3schools.com/excel/img_excel_chart_intro_1.svg (Biểu đồ trên là biểu đồ cột)
+LƯU Ý: Trong một số trường hợp, dữ liệu phải được xử lý trước khi vẽ thành biểu đồ.
+
++) Tạo biểu đồ trong Excel
+1.  Chọn phạm viA1:A8
+2.  Nhấp vào menu Chèn(Insert) , sau đó nhấp vào menu Dòng 2-D line và chọn Dòng 2-D line từ menu thả xuống:  https://www.w3schools.com/excel/img_excel_chart_intro_3_4.png
+LƯU Ý:  Có thể truy cập menu này bằng cách mở rộng Ribbon.
+=> Bây giờ bạn sẽ nhận được biểu đồ này: https://www.w3schools.com/excel/img_excel_chart_intro_5_5.png
+LƯU Ý:   Các ô 9 và 10 không được chọn trong phạm vi và do đó không được đưa vào biểu đồ.
+
++) Tạo biểu đồ khác trong Excel
+Hãy so sánh số liệu thống kê của các Pokemon; Charmander, Squirtle và Bulbasaur bằng biểu đồ cột.
+1.  Chọn phạm viA1:G4:  https://www.w3schools.com/excel/img_excel_chart_intro_6.png
+2.  Nhấp vào menu chèn , sau đó nhấp vào menu cột ( ) và chọn Cột cụm ( ) từ menu thả xuống:  https://www.w3schools.com/excel/img_excel_chart_intro_3_7.png
+LƯU Ý: Có thể truy cập menu này bằng cách mở rộng Ribbon.
+=> Bây giờ bạn sẽ nhận được biểu đồ này:  https://www.w3schools.com/excel/img_excel_chart_intro_8_5.png
+==> Biểu đồ cung cấp cái nhìn tổng quan trực quan về số liệu thống kê của Pokemon.
+Charmander, được biểu thị bằng các thanh màu cam, có tốc độ cao nhất. Squirtle, được biểu thị bằng các thanh màu xám, có khả năng phòng thủ cao nhất.
+LƯU Ý:  Tiêu đề biểu đồ mặc định là "Tiêu đề biểu đồ(Chart title)". Tiêu đề này có thể thay đổi. Bạn sẽ tìm hiểu về tùy chỉnh biểu đồ trong chương sau.
+
+@@@ EXCEL BAR CHARTS
+https://www.w3schools.com/excel/img_excel_chart_bar_1.png
+https://www.w3schools.com/excel/img_excel_chart_bar_2.png
+
+https://www.w3schools.com/excel/img_excel_chart_bar_3.png
+https://www.w3schools.com/excel/img_excel_chart_bar_4.png
+
+@@@ EXCEL STACKED BAR CHARTS(Biểu đồ thanh xếp chồng)
+https://www.w3schools.com/excel/img_excel_chart_intro_26.png
+https://www.w3schools.com/excel/img_excel_chart_bar_4_5.png
+https://www.w3schools.com/excel/img_excel_chart_bar_4_6.png
+
+https://www.w3schools.com/excel/img_excel_chart_bar_5.png
+https://www.w3schools.com/excel/img_excel_chart_bar_6.png
+
+@@@ EXCEL COLUMN CHARTS
++) Excel có ba loại biểu đồ cột khác nhau:
+1.  Cột cụm (Clustering Column)
+2.  Cột xếp chồng (Stacked Column)
+3.  Cột xếp chồng 100% (100% Stacked Column)
+https://www.w3schools.com/excel/img_excel_chart_intro_24.png
+https://www.w3schools.com/excel/img_excel_chart_column_1.png
+
+https://www.w3schools.com/excel/img_excel_chart_intro_26.png
+https://www.w3schools.com/excel/img_excel_chart_column_2.png
+https://www.w3schools.com/excel/img_excel_chart_intro_27.png
+
+@ EXCEL STACKED COLUMN CHARTS
+https://www.w3schools.com/excel/img_excel_chart_intro_26.png
+https://www.w3schools.com/excel/img_excel_chart_column_3.png
+https://www.w3schools.com/excel/img_excel_chart_column_4.png
+
++) 100% Stacked Column Chart
+https://www.w3schools.com/excel/img_excel_chart_intro_26.png
+https://www.w3schools.com/excel/img_excel_chart_column_5.png
+
+@@@ EXCEL PIE CHARTS
++) 2-D Pie Chart
+https://www.w3schools.com/excel/img_excel_chart_intro_24.png
+https://www.w3schools.com/excel/img_excel_chart_pie_1.png
+https://www.w3schools.com/excel/img_excel_chart_pie_2.png
+
++) Doughnut Chart
+https://www.w3schools.com/excel/img_excel_chart_intro_26.png
+https://www.w3schools.com/excel/img_excel_chart_pie_3.png
+https://www.w3schools.com/excel/img_excel_chart_pie_4.png
+
+LƯU Ý:  Biểu đồ có thể được tùy chỉnh bằng cách thêm nhãn. Điều này có thể giúp bạn hiểu rõ hơn về sự khác biệt giữa các danh mục khác nhau.
+LƯU Ý:  Dựa trên biểu đồ này, bạn không thể nói thế hệ nào có nhiều Pokemon hơn.
+
+@@@ EXCEL LINE CHARTS
+https://www.w3schools.com/excel/img_excel_chart_line_1.png
+https://www.w3schools.com/excel/img_excel_chart_line_2.png
+
+- Có thể chọn full bảng chuyển thành line chart:
+https://www.w3schools.com/excel/img_excel_chart_line_3.png
+https://www.w3schools.com/excel/img_excel_chart_line_4.png
+
+LƯU Ý: nó còn có thanh công cụ là   Switch Row/Column    nếu muốn chuyển đổi giữa các hàng và các cột.
+https://www.w3schools.com/excel/img_excel_chart_line_7.png
+
++) Line With Markers
+https://www.w3schools.com/excel/img_excel_chart_line_9.png
+https://www.w3schools.com/excel/img_excel_chart_line_10.png
+
+@@@ EXCEL STACKED LINE CHARTS
+https://www.w3schools.com/excel/img_excel_chart_line_11.png
+https://www.w3schools.com/excel/img_excel_chart_line_12.png
+
++) Stacked Line with Markers
+https://www.w3schools.com/excel/img_excel_chart_line_13.png
+https://www.w3schools.com/excel/img_excel_chart_line_14.png
+
+@@@ EXCEL 100% STACKED LINE CHARTS
+https://www.w3schools.com/excel/img_excel_chart_line_15.png
+https://www.w3schools.com/excel/img_excel_chart_line_16.png
+
++) 100% STACKED LINE WITH MARKERS
+https://www.w3schools.com/excel/img_excel_chart_line_17.png
+https://www.w3schools.com/excel/img_excel_chart_line_18.png
+
+@@@ EXCEL RADAR CHARTS
+Đây là Radar Chart:  https://www.w3schools.com/excel/img_excel_radar_chart_10.png
+https://www.w3schools.com/excel/img_excel_radar_chart_1.png
+https://www.w3schools.com/excel/img_excel_radar_chart_2.png
+
++) Radar With Markers
+https://www.w3schools.com/excel/img_excel_radar_chart_4.png
+https://www.w3schools.com/excel/img_excel_radar_chart_5.png
+
++) Filled Radar
+https://www.w3schools.com/excel/img_excel_radar_chart_6.png
+https://www.w3schools.com/excel/img_excel_radar_chart_7.png
+
+THẬN TRỌNG: Tốt hơn hết là tránh sử dụng biểu đồ radar đã điền(Filled Radar) có nhiều cột dữ liệu vì một số cột dữ liệu có thể che khuất các cột khác.
+
+@@@ EXCEL CHART CUSTOMIZATION(Tùy chỉnh biểu đồ)
+Hình ảnh về chart customization:  https://www.w3schools.com/excel/img_excel_chart_intro_9.png
+
++) Moving Charts
+1.  Select the chart by clicking on it.
+https://www.w3schools.com/excel/img_excel_chart_intro_11.png
+2.  Drag the chart and place it where you want
+https://www.w3schools.com/excel/img_excel_chart_intro_12.png
+
++) Resizing Charts(Biểu đồ thay đổi kích thước)
+1.  Select the chart by clicking on it.
+2.  Click and drag one of the 8 points shown on the chart border and drag them
+https://www.w3schools.com/excel/img_excel_chart_intro_13.6.png
+LƯU Ý: Các mũi tên trong hình ảnh phía trên chỉ vào nơi bạn có thể kéo để thay đổi kích thước biểu đồ.
+
++) Changing The Chart Title
+1.  Double click on the chart
+https://www.w3schools.com/excel/img_excel_chart_intro_16.png
+2.  Find "Chart Title" text in the newly opened menu and change it
+https://www.w3schools.com/excel/img_excel_chart_intro_17.png
+https://www.w3schools.com/excel/img_excel_chart_intro_18.png
+kết quả sau thay đổi:  https://www.w3schools.com/excel/img_excel_chart_intro_19.png 
+LƯU Ý: Bạn có thể xóa tiêu đề biểu đồ bằng cách nhấp vào tiêu đề đó và nhấn phím      Delete      trên bàn phím.
+
++) Tùy chọn tùy chỉnh
+    - Biểu đồ có thể được tùy chỉnh theo nhiều cách khác nhau, sau đây là một số yếu tố bạn có thể thay đổi:
+1.  Legends
+2.  Axis
+3.  Data labels
+4.  Grid lines
+5.  Styling and formatting
+
+@@@ INTRODUCTION EXCEL PIVOTTABLE
+- PivotTable là một chức năng trong Excel giúp bạn sắp xếp và phân tích dữ liệu.
+- Nó cho phép bạn thêm và xóa giá trị, thực hiện tính toán, lọc và sắp xếp các tập dữ liệu.
+- PivotTable giúp bạn cấu trúc và sắp xếp dữ liệu để hiểu các tập dữ liệu lớn.
+(Dữ liệu bạn sử dụng cần phải ở dạng bảng).
+(Dạng bảng là dữ liệu ở dạng bảng (hàng và cột).
+
+1.  Cột
+- Cột là dữ liệu dạng bảng theo chiều dọc.
+- Cột này bao gồm tiêu đề duy nhất nằm ở trên cùng.
+- Tiêu đề xác định dữ liệu bạn đang thấy được liệt kê ở phía dưới.
+https://www.w3schools.com/excel/img_excel_pivot_table_column.png
+
+2.  Hàng
+- Hàng là dữ liệu dạng bảng nằm ngang.
+- Dữ liệu trong cùng một hàng có liên quan với nhau.
+https://www.w3schools.com/excel/img_excel_table_pivot_row.png
+
+3.  Bộ lọc
+- Bộ lọc được sử dụng để chọn dữ liệu bạn muốn xem.
+https://www.w3schools.com/excel/img_excel_table_pivot_filter.png
+  Chế độ xem bộ lọc:  https://www.w3schools.com/excel/img_excel_table_pivot_filter_view.png
+
+4.  Giá trị
+- Giá trị xác định cách bạn trình bày dữ liệu.
+https://www.w3schools.com/excel/img_excel_table_pivot_values.png
+   Chế độ xem cài đặt giá trị(Bạn có thể thay đổi tên và cài đặt của các giá trị):  https://www.w3schools.com/excel/img_excel_table_pivot_values_view.png
+
++) Các trường và bố cục
+- TablePivot được hiển thị như thế nào tùy thuộc vào cài đặt của bạn.
+- Bảng Trường PivotTable được sử dụng để thay đổi cách bạn xem dữ liệu.
+- Các thiết lập có thể được tách thành hai phần: Trường và Bố cục:  https://www.w3schools.com/excel/img_excel_table_pivot_panel.png
+
+1.  Fields
+- Có thể chọn hoặc bỏ chọn các hộp kiểm để hiển thị hoặc thay đổi thuộc tính của dữ liệu.
+https://www.w3schools.com/excel/img_excel_table_pivot_fields_panel.png
+Bạn có thể nhấp vào mũi tên hướng xuống để thay đổi cách trình bày dữ liệu: https://www.w3schools.com/excel/img_excel_table_pivot_fields_panel_properties.png
+
+2.  Layout(Bố cục)
+- Kéo và thả các trường vào hộp bên phải để hiển thị dữ liệu trong bảng.
++) Bạn có thể kéo chúng vào bốn hộp khác nhau mà chúng tôi đã đề cập trước đó (bốn thành phần chính):
+     1.  Bộ lọc
+     2.  Hàng
+     3.  Cột
+     4.  Giá trị
+https://www.w3schools.com/excel/img_excel_table_pivot_fields_panel_drag_and_drop.png
+rong ví dụ này, chúng ta sẽ kéo và thả Sp. def vào Values:  https://www.w3schools.com/excel/img_excel_table_pivot_fields_added_spdef.png
+
+TÓM TẮT TOÀN BỘ VỀ TABLEPIVOT:
+TablePivot có thể được sử dụng ở cả chế độ đơn giản và nâng cao.
+Nó có thể được thiết lập theo nhiều cách khác nhau.
+Bạn có thể cấu hình nhiều bộ lọc, hàng, cột và giá trị khác nhau trên nhiều lớp khác nhau.
+Cách bạn thiết lập phụ thuộc vào nhu cầu của bạn và cách bạn muốn trình bày dữ liệu.
+
+@@@ EXCEL CASE: POKE MART SHOP CART(Giỏ hàng)
+https://www.w3schools.com/excel/case1.png
++) Để giải quyết trường hợp này, chúng ta cần hoàn thành những việc sau:
+       - Giá cho các mặt hàng ( C2:C8)
+       - Tổng phụ(Subtotal) ( B10)
+       - Thêm chiết khấu(Discount) ( B11)
+       - Tổng giá(Total) ( B13 )
+https://www.w3schools.com/excel/case2.png
+https://www.w3schools.com/excel/case3.png
+https://www.w3schools.com/excel/case4.png
+https://www.w3schools.com/excel/case5.png
+https://www.w3schools.com/excel/case_6.png
+
++) Chúng ta hãy tìm tổng phụ bằng cách sử dụng hàm   SUM   trên phạm vi C2:C8
+1.  Kiểu B10(=SUM)
+2.  Nhấp đúp vào chức năng SUM:  https://www.w3schools.com/excel/case6.png
+https://www.w3schools.com/excel/case7.png
+3.  Đánh dấu phạm vi C2:C8:  https://www.w3schools.com/excel/case8.png
+4.  Nhấn enter:  https://www.w3schools.com/excel/case9.png
+
++) Tiếp theo, chúng ta hãy thêm một mức giảm giá 10%. Nhập F11(10):
+https://www.w3schools.com/excel/case10.png
+   - Áp dụng chiết khấu(discount) vào tổng phụ(subtotal):
+1.  Chọn B11, nhập ( = )
+LƯU Ý:  Được sử dụng (F11/100) để thay đổi giá trị 10 thành 0.1, đó là 10%.
+2.  Kiểu (F11/100)*B10:  https://www.w3schools.com/excel/case11.png
+3.  Nhấn enter:  https://www.w3schools.com/excel/case12.png
+
++) Trừ chiết khấu B11khỏi tổng phụ  B10 để tính tổng.
+1.  Chọn loại B13 ( = ):  https://www.w3schools.com/excel/case13.png
+2.  Chọn số trừ B10:  https://www.w3schools.com/excel/case13.png
+3.  Kiểu ( - )
+4.  Chọn số trừ B11:  https://www.w3schools.com/excel/case13.png
+5.  Nhấn enter:  https://www.w3schools.com/excel/case14.png
+  
+-  Giá cho các mặt hàng
+Phạm vi C2:D8tính toán giá bằng cách nhân giá mặt hàng và giỏ hàng
+- Tổng phụ
+Hàm SUMcộng phạm viC2:C8
+- Thêm chiết khấu
+Chiết khấu được tính bằng cách sử dụng F11(10)vào công thức trongB11
+- Tổng giá
+Tổng giá được tính bằng cách trừ chiết khấu khỏi tổng phụ
+https://www.w3schools.com/excel/case15.png
+
+@@@ EXCEL CASE: POKE MART, STYLING
+
+@@@ EXCEL  AND  FUNCTION
+- Hàm AND là hàm được tạo sẵn trong Excel, trả về giá trị ĐÚNG hoặc SAI dựa trên hai hoặc nhiều điều kiện.
+- Nó được gõ   =AND   và bao gồm hai hoặc nhiều điều kiện.
+LƯU Ý:  Hàm AND thường được sử dụng cùng với hàm IF.
+CÚ PHÁP:  =AND([logical1], [logical2],...)
+(Các điều kiện được gọi là [logical1], [logical2], v.v.)
++) Các điều kiện có thể kiểm tra những thứ như:
+      - Nếu một số lớn hơn một số khác  >
+      - Nếu một số nhỏ hơn một số khác  <
+      - Nếu một số hoặc văn bản bằng một cái gì đó   =
+LƯU Ý: Các phần khác nhau của hàm được phân tách bằng một ký hiệu, như dấu phẩy    ,     hoặc dấu chấm phẩy     ;
+(Biểu tượng phụ thuộc vào Cài đặt ngôn ngữ của bạn).
+
++) Ví dụ hàm END
+    - Kiểm tra xem loại Pokemon đó có phải là lửa và có tốc độ lớn hơn 70 không:  https://www.w3schools.com/excel/img_excel_and.png
+    - Hàm trả về "TRUE" hoặc "FALSE".
+1.  Chọn ô D2
+2.  Kiểu    =AND       : https://www.w3schools.com/excel/img_excel_and2.png
+3. Nhấp đúp vào lệnh   AND
+4.  Chỉ định điều kiện đầu tiên B2 = "Fire"
+5.   Kiểu    ,     hoặc      ;
+6.  Chỉ định điều kiện thứ hai   C2>70:  https://www.w3schools.com/excel/img_excel_and3.png
+7.  Nhấn enter
+ Vì giá trị trong ô B2 không phải là "Fire" nên điều kiện đầu tiên là False
+  Vì giá trị trong ô C2 nhỏ hơn 70 nên điều kiện thứ hai cũng là False
+Tất cả các điều kiện phải đúng để hàm   AND   trả về True.
+LƯU Ý: Giá trị văn bản phải nằm trong dấu ngoặc kép  " "
+Tương tự các tên còn lại:  https://www.w3schools.com/excel/img_excel_and4.png ==> https://www.w3schools.com/excel/img_excel_and5.png
+==> Chỉ có Charmeleon và Charizard có hệ Lửa và tốc độ lớn hơn 70, do đó hàm trả về "TRUE".
+
++) Ví dụ hàm  AND  (có IF)
+     - Kết hợp hàm AND với hàm IF cho phép bạn kiểm tra nhiều điều kiện cho hàm IF:
+LƯU Ý: Hàm IF cho phép bạn chỉ định giá trị trả về.
+Hàm IF được gõ    =IF    và có 3 phần:
+CÚ PHÁP:  =IF(logical_test, [value_if_true], [value_if_false])
+(Hàm  AND  thay cho điều kiện     logical_test       ).
+1.  Chọn ô C2
+2.  Kiểu   =IF
+3.  Nhấp đúp vào lệnh   IF:  https://www.w3schools.com/excel/img_excel_if_and.png
+4.  Kiểu   AND
+5.  Nhấp đúp vào lệnh  AND    :  https://www.w3schools.com/excel/img_excel_if_and2.png
+6.  Chỉ định điều kiện đầu tiên B2="Fire"
+7.  Kiểu  ,    hoặc    ;
+8.  Chỉ định điều thứ điều kiện thứ hai  C2>70
+9.  Kiểu   ),    hoặc   );
+10.  Chỉ định giá trị    "Yes"   khi cả hai điều kiện đều ĐÚNG
+11.  Kiểu   ,     hoặc      ;
+12.  Chỉ định giá trị    "No"     khi cả hai điều kiện đều SAI
+13.  Nhập    )    và nhấn enter:  https://www.w3schools.com/excel/img_excel_if_and3.png
+                                                  https://www.w3schools.com/excel/img_excel_if_and4.png
+Đáp án cuối cùng:  https://www.w3schools.com/excel/img_excel_if_and5.png (Chỉ có Charmeleon và Charizard có hệ Lửa và tốc độ lớn hơn 70, do đó hàm trả về "Yes".
+
+@@@ EXCEL  AVERAGE  FUNCTION
+- Hàm  AVERAGE  là hàm được tạo sẵn trong Excel, dùng để tính giá trị trung bình (trung bình cộng).
+- Nó được ghi là   =AVERAGE
+- Nó cộng phạm vi và chia cho số lượng quan sát.
+LƯU Ý:  Hàm AVERAGE bỏ qua các ô có văn bản.
++) Cách sử dụng chức năng     =AVERAGE     theo từng bước:
+1.  Chọn một ô (F2):  https://www.w3schools.com/excel/average1.png 
+2.  Kiểu   =AVERAGE     :  https://www.w3schools.com/excel/average3.png
+3.  Nhập đúp vào lệnh  AVERAGE
+4.  Chọn một phạm vi (B2:E2):  https://www.w3schools.com/excel/average4.png
+5.  Nhấp enter:  https://www.w3schools.com/excel/average5.png
+6.  Tiếp theo, điền F2:F7:  https://www.w3schools.com/excel/average6.png
+
+VÍ DỤ KHÁC: (Sử dụng ô có văn bản)
+https://www.w3schools.com/excel/average7.png
+==> Hàm này bỏ qua các ô có văn bản và hoàn tất phép tính.
+
+@@@ EXCEL  AVERAGEIF  FUNCTION
+- Hàm    AVERAGEIF    là hàm được tạo sẵn trong Excel, dùng để tính giá trị trung bình của một phạm vi dựa trên điều kiện đúng hoặc sai .
+- Nó được ghi là    =AVERAGEIF     và có ba phần:
+CÚ PHÁP:   =AVERAGEIF(range, criteria, [average_range])
++) Tình trạng này được gọi là criteria, có thể kiểm tra những điều như:
+1.  Nếu một số lớn hơn một số khác  >
+2.  Nếu một số nhỏ hơn một số khác  <
+3.  Nếu một số hoặc văn bản bằng một cái gì đó  =
+    [average_range]    là phạm vi mà hàm tính giá trị trung bình.
+LƯU Ý:    [average_range]     là tùy chọn. Nếu không được chỉ định, hàm sẽ tính toán giá trị trung bình của cùng phạm vi như điều kiện.
+LƯU Ý:   Các phần khác nhau của hàm được phân tách bằng một ký hiệu, như dấu phẩy    ,    hoặc dấu chấm phẩy    ;
+
+Ví dụ hàm AVERAGEIF
+1.  Chọn ô F3
+2.  Kiểu   =AVERAGEIF:  https://www.w3schools.com/excel/img_excel_averageif2.png
+3.  Nhấp đúp vào lệnh  AVERAGEIF
+4.  Chỉ định phạm vi cho điều kiện B2:B10(các giá trị Loại 1)
+5.  Kiểu   ,     hoặc      ;
+6.  Chỉ định tiêu chí (ô E3 có giá trị "Cỏ")
+7.  Kiểu   ,     hoặc      ;
+8.  Chỉ định phạm vi cho giá trị trung bình C2:C10(các giá trị Tốc Độ): https://www.w3schools.com/excel/img_excel_averageif3.png
+                                                                                                           https://www.w3schools.com/excel/img_excel_averageif4.png
+9.  Nhấn enter: https://www.w3schools.com/excel/img_excel_averageif5.png
+
+@@@ EXCEL  AVERAGEIFS  FUNCTION
+- Hàm AVERAGEIFS là hàm được tạo sẵn trong Excel, dùng để tính giá trị trung bình của một phạm vi dựa trên một hoặc nhiều điều kiện đúng hoặc sai.
+- Nó được ghi là   =AVERAGEIFS       :
+CÚ PHÁP:  =AVERAGEIFS(average_range; criteria_range1, criteria1,...)
++) Các điều kiện được gọi là criteria1, criteria2,...v.v, có thể kiểm tra những điều như:
+1.  Nếu một số lớn hơn một số khác  >
+2.  Nếu một số nhỏ hơn một số khác  <
+3.  Nếu một số hoặc văn bản bằng một cái gì đó  =
+LƯU Ý: Các phần khác nhau của hàm được phân tách bằng một ký hiệu, như dấu phẩy     ,     hoặc dấu chấm phẩy     ;      .Biểu tượng phụ thuộc vào Cài đặt ngôn ngữ của bạn.
+
++) Ví dụ hàm  AVERAGEIFS
+1.  Chọn ô H3
+2.  Kiểu   =AVERAGEIFS: https://www.w3schools.com/excel/img_excel_averageifs2.png 
+3.  Nhấp đúp vào lệnh  AVERAGEIFS
+4.  Chỉ định phạm vi cho giá trị trung bình C2:C13(các giá trị Phòng thủ): https://www.w3schools.com/excel/img_excel_averageifs3.png
+5.  Kiểu     ,      hoặc      ;
+6.  Chỉ định phạm vi cho điều kiện đầu tiên B2:B13(các giá trị Loại 1)
+7.  Kiểu     ,      hoặc      ;
+8.  Chỉ định tiêu chí (ô  F3 có giá trị "Cỏ"):  https://www.w3schools.com/excel/img_excel_averageifs3.png
+9.  Kiểu     ,      hoặc      ;
+10.  Chỉ định phạm vi cho điều kiện thứ hai D2:D13(các giá trị Thế hệ):  https://www.w3schools.com/excel/img_excel_averageifs3.png
+11.  Kiểu     ,      hoặc      ;
+12.  Chỉ định tiêu chí (ô G3 có giá trị "1"):  https://www.w3schools.com/excel/img_excel_averageifs3.png
+https://www.w3schools.com/excel/img_excel_averageifs4.png
+https://www.w3schools.com/excel/img_excel_averageifs5.png
+13.  Nhấn enter:  https://www.w3schools.com/excel/img_excel_averageifs5.png
+LƯU Ý: Bạn có thể sử dụng hàm điền cho các hàng khác, nhưng hãy đảm bảo sử dụng tham chiếu tuyệt đối cho các phạm vi.
+
+@@@ EXCEL  CONCAT   FUNCTION
+- Nối là liên kết một cái gì đó lại với nhau.
+- CONCAT là một hàm trong Excel và viết tắt của concatenate(nối liền).
+- Nó được ghi là   =CONCAT
+CÚ PHÁP:   =CONCAT(ce111, delimiter, ce112)      #delimiter nghĩa là phân cách
+LƯU Ý: Dấu phân cách là khoảng cách hoặc ký hiệu được sử dụng để phân tách các phần tử nội dung với nhau.
+
++) Ví dụ về phân cách(delimiter)
+comma ,   semicolon ;   quotes "   or '   braces {}   pipes |   slashes/ \
+
++) Cách sử dụng hàm CONCAT
+ -  Để kết hợp các giá trị từ nhiều ô Excel, hãy sử dụng    CONCAT      .
+BƯỚC 1: BẮT ĐẦU HÀM CONCAT
+1.  Chọn một ô E2
+2.  Kiểu   =CONCAT     :  https://www.w3schools.com/excel/img_excel_concat1.png   
+3.  Nhấp đúp vào lệnh  CONCAT
+BƯỚC 2: LIÊN KẾT CÁC Ô
+4.  Chọn một ô (A2): https://www.w3schools.com/excel/img_excel_concat2.png
+5.  Thêm dấu phẩy     ,    hoặc     ;
+6.  Thêm một khoảng trắng bên trong dấu ngoặc kép để tạo dấu phân cách ( " " )
+7.  Thêm dấu phẩy     ,     hoặc     ;
+
+8.  Chọn một ô khác (A3): https://www.w3schools.com/excel/img_excel_concat2.png
+9.  Nhấn enter:  https://www.w3schools.com/excel/img_excel_concat3.png
+==> Hàm này trả về nội dung của A2 và A3 được phân tách bằng    " "   dấu phân cách.
+
+- Bạn cũng có thể sử dụng nhiều ký hiệu hơn để phân biệt, chẳng hạn như thêm từ    " and "    .
+https://www.w3schools.com/excel/img_excel_concat4.png
+https://www.w3schools.com/excel/img_excel_concat5.png
+
+- Hàm CONCAT chấp nhận cả giá trị ô là văn bản và số, bạn có thể kết hợp chúng theo bất kỳ cách nào bạn thích. Kết hợp các giá trị ô với chuỗi văn bản làm dấu phân cách để làm cho đầu ra có tính mô tả hơn!
+https://www.w3schools.com/excel/img_excel_concat6.png
+https://www.w3schools.com/excel/img_excel_concat7.png
+
+@@@ EXCEL  COUNT  FUNTION
+- Hàm COUNT là hàm được tạo sẵn trong Excel, dùng để đếm các ô có số trong một phạm vi.
+- Nó được ghi là  =COUNT
+LƯU Ý: Hàm  COUNT  chỉ đếm các ô có số, không đếm các ô có chữ cái . Hàm  COUNTA  được sử dụng tốt hơn nếu các ô có chữ cái.
++) Cách sử dụng chức năng  =COUNT     :
+1.  Chọn một ô
+2.  Kiểu   =COUNT
+3.  Nhấp đúp vào lệnh COUNT
+4.  Chọn một phạm vi
+5.  Nhấn enter
+
++) Hàm COUNT, từng bước một:
+1.  Lựa chọn D23
+2.  Kiểu  =COUNT    : https://www.w3schools.com/excel/count2.png
+3.  Nhấp đúp vào COUNT trong menu
+4.  Chọn phạm vi D2:D21: https://www.w3schools.com/excel/count3.png
+5.  Nhấn enter: https://www.w3schools.com/excel/count4.png
+
+LƯU Ý: Hàm  =COUNT chỉ đếm những ô có số trong một phạm vi.
+
++) Một ví dụ không hoạt động
+- Bây giờ, chúng ta hãy thử một ví dụ không hiệu quả.
+Áp dụng hàm  =COUNT cho phạm vi A2:A21 chỉ có các ô có chữ cái.
+https://www.w3schools.com/excel/count5.png
+https://www.w3schools.com/excel/count6.png
+==> Nó trả về giá trị 0, không tìm thấy ô nào có số. Phạm vi  A2:A21  chỉ có các ô có chữ cái.
+
+@@@ EXCEL  COUNTA  FUNCTION
+- Hàm COUNTA là hàm được tạo sẵn trong Excel, dùng để đếm tất cả các ô trong một phạm vi có giá trị, bao gồm cả số và chữ cái.
+- Nó được ghi là  =COUNTA
++) Cách sử dụng chức năng  =COUNTA     :
+1.  Chọn một ô
+2.  Kiểu  =COUNTA
+3.  Nhấp đúp vào lệnh COUNTA
+4.  Chọn một phạm vi
+5.  Nhấn enter
+
++) Hàm COUNTA, từng bước một: 
+1.  Lựa chọn A23
+2.  Kiểu  =COUNTA    : https://www.w3schools.com/excel/counta3.png
+3.  Nhấp đúp vào COUNTA trong menu
+4.  Chọn phạm vi A2:A21: https://www.w3schools.com/excel/counta4.png
+5.  Nhấn enter:  https://www.w3schools.com/excel/counta5.png
+==> Hàm  COUNTA   đã đếm thành công 20 ô có giá trị nằm trong phạm vi A2:A21.
+
+- Áp dụng hàm   COUNTA   cho D2:D21. Đếm một phạm vi chỉ bằng số.
+https://www.w3schools.com/excel/counta6.png
+kết quả: https://www.w3schools.com/excel/counta7.png
+
+@@@ EXCEL  COUNTBLANK  FUNCTION
+- Hàm   COUNTBLANK   là hàm được tạo sẵn trong Excel, dùng để đếm các ô trống trong một phạm vi.
+- Nó được ghi là  =COUNTBLANK
+LƯU Ý: Hàm   COUNTBLANK   hữu ích để tìm các ô trống trong một phạm vi.
+
++) Cách sử dụng chức năng   =COUNTBLANK    :
+1.  Chọn một ô
+2.  Kiểu  =COUNTBLANK
+3.  Nhấp đúp vào lệnh COUNTBLANK
+4.  Chọn một phạm vi
+5.  Nhấn enter
+
++) Hàm COUNTBLANK, từng bước một:
+1.  Lựa chọn C23
+2.  Viết  =COUNTBLANK   : https://www.w3schools.com/excel/countblank2.png
+3. Nhấp đúp vào  COUNTBLANK trong menu
+4.  Chọn phạm vi C2:C21:  https://www.w3schools.com/excel/countblank3.png
+5.  Nhấn enter:  https://www.w3schools.com/excel/countblank4.png
+==> Hàm   COUNTBLANK    đã đếm thành công 8 các ô trống trong phạm vi C2:C21.
+
+@@@ EXCEL  COUNTIF  FUNCTION
+- Hàm COUNTIF là hàm được tạo sẵn trong Excel, dùng để đếm các ô theo chỉ định.
+- Nó được ghi là  =COUNTIF
+LƯU Ý: Hàm COUNTIF có thể có cách sử dụng cơ bản hoặc nâng cao hơn. Bài viết này đề cập đến cách sử dụng cơ bản để đếm các số và từ cụ thể.
+
++) Cách sử dụng chức năng   =COUNTIF    :
+1.  Chọn một ô
+2.  Kiểu=COUNTIF
+3.  Nhấp đúp vào lệnh COUNTIF
+4.  Chọn một phạm vi
+5.  Kiểu    ,    hoặc     ;
+6.  Chọn một ô (tiêu chí, giá trị mà bạn muốn đếm)
+7.  Nhấn enter
+
+VÍ DỤ:
+1.  Chúng tôi muốn đếm hàm  COUNTIF  trong phạm vi G5:G15:  https://www.w3schools.com/excel/countif2.png
+                                                                                                              https://www.w3schools.com/excel/countif3.png
+2.  Được nhập    ,     hoặc    ;    sau khi phạm vi được chọn , cho hàm biết bạn muốn đếm những gì: https://www.w3schools.com/excel/countif4.png
+                                                                                                                                                                 https://www.w3schools.com/excel/countif5.png
+3.  Tiếp theo chọn F5
+4.  Nhấn enter:  https://www.w3schools.com/excel/countif6.png
+=> Làm tiếp tục cho các hàm còn lại
+
+LƯU Ý: có thể sử dụng kí hiệu đô la($) cho phạm vi(range), còn criteria thì không cần thêm kí hiệu đô la.
+https://www.w3schools.com/excel/countif9.png
+https://www.w3schools.com/excel/countif10.png
+https://www.w3schools.com/excel/countif11.png
+
++) Một ví dụng không hoạt động
+- Hãy thử một ví dụ không hiệu quả.
+Điền G5:G15 mà không khóa các tham chiếu để xem điều gì xảy ra:  https://www.w3schools.com/excel/countif12.png
+==> Nếu các tham chiếu cho phạm vi được giữ nguyên, hàm điền sẽ di chuyển phạm vi xuống dưới, bao gồm các ô trống và bỏ qua phạm vi chứa dữ liệu.
+
+@@@ EXCEL  COUNTIFS  FUNCTION
+- Hàm  COUNTIFS  là một hàm được tạo sẵn trong Excel, dùng để đếm các ô trong một phạm vi dựa trên một hoặc nhiều điều kiện đúng hoặc sai.
+- Nó được ghi là  =COUNTIFS
+CÚ PHÁP:   =COUNTIFS(criteria_range1, criteria1, [criteria_range2, criteria2],...)
+
++) Các điều kiện được gọi là criteria1, criteria2,...v.v., có thể kiểm tra những điều như:
+      - Nếu một số lớn hơn một số khác  >
+      - Nếu một số nhỏ hơn một số khác  <
+      - Nếu một số hoặc văn bản bằng một cái gì đó  = 
+=> Dấu critera_range1, criteria_range2, v.v. là các phạm vi mà hàm kiểm tra các điều kiện.
+
++) Ví dụ hàm COUNTIFS
+Tìm số lượng Pokemon hệ Nước thế hệ thứ nhất: Điều kiện là loại phải là "Nước" và thế hệ phải là 1.
+https://www.w3schools.com/excel/img_excel_countifs.png
+LƯU Ý: Toàn bộ tập dữ liệu tiếp tục sau hàng 14, cho đến hàng 759.
+ 
++) Ví dụ về hàm COUNTIFS, từng bước một:
+1.  Chọn ô G3
+2.  Kiểu    =COUNTIFS     : https://www.w3schools.com/excel/img_excel_countifs2.png
+3.  Nhấp đúp vào lệnh COUNTIFS
+4.  Chỉ định phạm vi cho loại B2:B759(các giá trị Loại 1)
+5.   Kiểu    ,    hoặc     ;
+6.   Chỉ định tiêu chí (ô E3 có giá trị "Nước")
+7.   Kiểu    ,    hoặc     ;
+8.  Chỉ định phạm vi cho điều kiện thứ hai C2:C759(các giá trị Thế hệ)
+9.   Kiểu    ,    hoặc     ;
+10.  Chỉ định tiêu chí (ô F3có giá trị "1"): https://www.w3schools.com/excel/img_excel_countifs3.png
+                                                                      https://www.w3schools.com/excel/img_excel_countifs4.png    
+11.  Nhấn enter:  https://www.w3schools.com/excel/img_excel_countifs5.png
+
+LƯU Ý: Bạn có thể thêm nhiều điều kiện hơn bằng cách lặp lại các bước 7-10 trước khi enter.
+
+EXCEL  IF  FUNCTION
+- Hàm IF là hàm được tạo sẵn trong Excel, trả về giá trị dựa trên điều kiện đúng hoặc sai.
+- Nó được gọi là  =IF
+CÚ PHÁP:  =IF(logical_test, [value_if_true], [value_if_true])
+
++) Tình trạng này được gọi là    logical_test     , có thể kiểm tra những điều như:
+       - Nếu một số lớn hơn một số khác  >
+       - Nếu một số nhỏ hơn một số khác  <
+       - Nếu một số hoặc văn bản bằng một cái gì đó  =
+
+LƯU Ý: Bạn có thể quyết định cả giá trị trả về và điều kiện.
+VÍ DỤ HÀM IF (BẰNG)
++) Ví dụ về hàm  IF , từng bước một:
+1.  Chọn ô D2
+2.  Kiểu   =IF     : https://www.w3schools.com/excel/img_excel_if_grass2.png
+3.  Nhấp đúp vào lệnh  IF
+4.  Chỉ định điều kiện B2="Grass"
+5.  B2:B759(các giá trị Loại 1)
+5.   Kiểu    ,    hoặc     ;
+6.  Chỉ định giá trị "Yes" khi điều kiện là ĐÚNG:  https://www.w3schools.com/excel/img_excel_if_grass3.png
+7.  Kiểu    ,    hoặc     ;
+8.  Chỉ định giá trị "No" khi điều kiện là SAI: https://www.w3schools.com/excel/img_excel_if_grass4.png
+9.  Nhấn enter:  https://www.w3schools.com/excel/img_excel_if_grass5.png
+==> Vì giá trị trong ô  B2 là "Grass" nên điều kiện là ĐÚNG và hàm sẽ trả về "Yes".
+
+LƯU Ý:  Giá trị văn bản phải nằm trong dấu ngoặc kép: " "
+
+VÍ DỤ HÀM IF (LỚN HƠN)
+1.  Chọn ô D2
+2.   Kiểu  =IF    :  https://www.w3schools.com/excel/img_excel_if_greater_than2.png
+3.   Nhập đúp vào lệnh IF
+4.   Chỉ định điều kiện C2>500
+5.   Kiểu    ,    hoặc     ;
+6.   Chỉ định giá trị "Yes" khi điều kiện là ĐÚNG: https://www.w3schools.com/excel/img_excel_if_greater_than3.png
+7.   Kiểu    ,    hoặc     ;
+8.   Chỉ định giá trị "No" khi điều kiện là SAI: https://www.w3schools.com/excel/img_excel_if_greater_than4.png
+9.   Nhấn enter: https://www.w3schools.com/excel/img_excel_if_greater_than5.png
+==> Vì giá trị trong ô C2 là 318 nên điều kiện là SAI và hàm sẽ trả về "Không".
+
+@@@ EXCEL  IFS  FUNCTION
+- Hàm IFS là hàm được tạo sẵn trong Excel, trả về giá trị dựa trên một hoặc nhiều điều kiện đúng hoặc sai.
+- Nó được gọi là  =IFS
+CÚ PHÁP:  =IFS(logical_test1, value_if_true1, [logical_test2, value_if_true2], [logical_test3; ...)
+
++) Các điều kiện được gọi là logical_test1, logical_test2, ..., có thể kiểm tra những điều như:
+      - Nếu một số lớn hơn một số khác >
+      - Nếu một số nhỏ hơn một số khác  <
+      - Nếu một số hoặc văn bản bằng một cái gì đó  =
+=> Mỗi điều kiện được kết nối với một giá trị trả về.
+LƯU Ý: Có thể có nhiều hơn một điều kiện đúng nên hàm sẽ trả về giá trị cho điều kiện đúng đầu tiên.
+
++) Ví dụ hàm IFS
+1.   Chọn ô D2
+2.   Kiểu  =IFS:  https://www.w3schools.com/excel/img_excel_ifs2.png
+3.   Nhấp đúp vào lệnh IFS
+4.   Chỉ định điều kiện đầu tiên C2>90
+5.   Kiểu    ,    hoặc     ;
+6.   Chỉ định giá trị "Fast" khi điều kiện đầu tiên là ĐÚNG:  https://www.w3schools.com/excel/img_excel_ifs3.png
+7.   Kiểu    ,    hoặc     ;
+8.   Chỉ định điều kiện thứ hai C2>50
+9.   Kiểu    ,    hoặc     ;
+10.  Chỉ định giá trị "Normal" khi điều kiện thứ hai là ĐÚNG
+11.  Kiểu    ,    hoặc     ;
+12.  Chỉ định điều kiện thứ ba C2<=50
+13.  Kiểu    ,    hoặc     ;
+14.  Chỉ định giá trị "Slow" khi điều kiện thứ ba là ĐÚNG
+https://www.w3schools.com/excel/img_excel_ifs4.png
+15.  Nhập enter:  https://www.w3schools.com/excel/img_excel_ifs5.png
+=> Vì giá trị trong ô C2 là "45", điều kiện thứ nhất và thứ hai là sai , còn điều kiện thứ ba là đúng (nhỏ hơn hoặc bằng 50), nên hàm sẽ trả về "Chậm".
+
+LƯU Ý: Giá trị văn bản phải nằm trong dấu ngoặc kép: " "
+
+@@@ EXCEL  LEFT  FUNCTION
+* CHÚ THÍCH:    cell mang nghĩa là ô trong excel.
+
+- Hàm LEFT được sử dụng để lấy một lượng ký tự đã chọn, đếm từ bên trái của ô Excel. Số đã chọn phải lớn hơn 0 và được đặt thành 1 theo mặc định.
+- Nó được gọi là   =LEFT
+
++) Nếu bạn muốn sử dụng hàm trên một ô riêng lẻ, hãy viết:   =LEFT(cell)
++) Nếu bạn muốn sử dụng hàm trên một phạm vi ô, hãy viết:  =LEFT(start cell:end cell)
+
++) Cách sử dụng hàm LEFT
+- Để lấy giá trị từ phía bên trái của ô excel, hãy sử dụng LEFT.
+
+VÍ DỤ:
+1.  Chọn một ô E2
+2.  Kiểu  LEFT: https://www.w3schools.com/excel/img_excel_left1.png
+3.  Nhấp đúp vào lệnh LEFT
+4.  Chọn một ô (A2):  https://www.w3schools.com/excel/img_excel_left2.png
+5.  Nhấn enter:  https://www.w3schools.com/excel/img_excel_left3.png
+
+
++) Cách sử dụng hàm LEFT với độ dài ký tự được xác định
+- Học cách sử dụng LEFT để có được nhiều hơn một kí tự.
+1.  Chọn một ô E2
+2.  Kiểu LEFT:  https://www.w3schools.com/excel/img_excel_left4.png
+3.  Nhấp đúp vào lệnh LEFT
+4.  Nhập ô (A2) và xác định độ dài ký tự bạn muốn lấy, sử dụng a  , làm dấu phân cách (A2, 3)
+5.  Nhấn enter:  https://www.w3schools.com/excel/img_excel_left5.png
+==> Hàm này trả về 3 ký tự đầu tiên từ ô A2.
+
++) Cách sử dụng hàm LEFT trên một phạm vi ô
+1.  Chọn một ô (E2)
+2.  Kiểu LEFT:  https://www.w3schools.com/excel/img_excel_left6.png
+3.  Nhấp đúp vào lệnh LEFT
+4.  Chọn các ô (A2:A4) và xác định độ dài của các ký tự bạn muốn lấy, sử dụng a  ,     làm dấu phân cách (A2:A4, 3):  https://www.w3schools.com/excel/img_excel_left6.png
+5.  Nhấn enter:  https://www.w3schools.com/excel/img_excel_left7.png
+==> Hàm này trả về 3 ký tự đầu tiên từ mỗi ô trong phạm vi A2:A4
+
+@@@ EXCEL LOWER FUNCTION
+- Hàm LOWER được sử dụng để viết chữ thường trong ô.
+- Việc thay đổi chữ hoa/thường trong các giá trị ô có thể hữu ích khi có nhiều trường hợp không nhất quán giữa các ô nhập liệu hoặc khi chuẩn bị tập dữ liệu để sử dụng phân biệt chữ hoa/thường.
+- Nó được gọi là  =LOWER
+
++) Nếu bạn muốn sử dụng hàm trên một ô riêng lẻ, hãy viết:  =LOWER(cell)
++) Nếu bạn muốn sử dụng hàm trển một phạm vi ô, hãy viết:  =LOWER(start cell:end cell)
+
+LƯU Ý: A là chữ in hoa  ; a là chữ thường
+
++) Cách sử dụng hàm LOWER
+- Để hạ thấp văn bản trong ô excel, hãy sử dụng lệnh  LOWER   .
+1.  Chọn một ô E2
+2.  Kiểu  =LOWER:  https://www.w3schools.com/excel/img_excel_lower1.png
+3.  Nhấp đúp vào lệnh LOWER
+4.  Chọn một ô (A2):  https://www.w3schools.com/excel/img_excel_lower2.png
+5.  Nhấn enter:  https://www.w3schools.com/excel/img_excel_concat3.png
+==> Chữ hoa và chữ thường của cell A2 đã được thay đổi.
+
++) Cách sử dụng hàm LOWER trên một phạm vi ô
+1.  Chọn ô bắt đầu (A2):  https://www.w3schools.com/excel/img_excel_lower4.png
+2.  Thêm dấu hai chấm (:)
+3.  Chọn ô kết thúc (B21)
+4.  Nhấn enter:  https://www.w3schools.com/excel/img_excel_lower5.png
+
+@@@ EXCEL MAX FUNCTION
+- Hàm MAX là hàm được tạo sẵn trong Excel, dùng để tìm số lớn nhất trong một phạm vi.
+- Nó được gọi là  =MAX
+LƯU Ý: Hàm  MAX  và  MIN sẽ bỏ qua các ô có văn bản. Nó chỉ hoạt động với các ô có số.
+ 
++) Cách sử dụng hàm  =MAX:
+1.  Chọn một ô (G5)
+2.  Kiểu  =MAX: https://www.w3schools.com/excel/max2.png
+3.  Nhấp đúp vào lệnh MAX
+4.  Chọn một phạm vi (D2:D21): https://www.w3schools.com/excel/max3.png 
+5.  Nhấn enter:  https://www.w3schools.com/excel/max4.png
+==> Chức năng đã tìm ra giá trị cao nhất, 525. Cloyster có Tổng chỉ số cao nhất trong các Pokemon trong phạm vi D2:D21.
+
+@@@ EXCEL MIN FUNCTION
+- Hàm MIN là hàm được tạo sẵn trong Excel, dùng để tìm số nhỏ nhất trong một phạm vi.
+- Nó được gọi là  =MIN
+LƯU Ý: Hàm  MAX  và  MIN sẽ bỏ qua các ô có văn bản. Nó chỉ hoạt động với các ô có số.
+
++) Cách sử dụng  =MIN:
+1.  Chọn một ô (G5)
+2.  Kiểu  =MIN:  https://www.w3schools.com/excel/min3.png
+3.  Nhấp đúp vào lệnh  MIN
+4.  Chọn một phạm vi (D2:D21):  https://www.w3schools.com/excel/min4.png
+5.  Nhấn enter:  https://www.w3schools.com/excel/min5.png
+==> Hàm đã tìm thấy giá trị thấp nhất thành công, 200. Magikarp có Tổng chỉ số thấp nhất trong các Pokemon trong phạm vi D2:D21.
+
+@@@ EXCEL MEDIAN FUNCTION
+- Hàm MEDIAN là hàm được tạo sẵn trong Excel, trả về giá trị ở giữa trong dữ liệu.
+- Nó được gọi là  =MEDIAN
+LƯU Ý: Trung vị là một loại giá trị trung bình, mô tả vị trí trung tâm dữ liệu.
+
++) Cách sử dụng  =MEDIAN  theo từng bước:
+1.  Chọn một ô (H2)
+2.  Kiểu =MEDIAN:  https://www.w3schools.com/excel/median1.png
+3.  Nhấp đúp vào lệnh MEDIAN
+4.  Chọn một phạm vi (A2:G2):  https://www.w3schools.com/excel/median4.png
+5.  Nhấn enter:  https://www.w3schools.com/excel/median5.png
+==>  Bạn đã tìm được trung vị thành công khi sử dụng hàm  =MEDIAN
+
+LƯU Ý: nó tìm thấy giá trị ở giữa dữ liệu, đó là D2(2)giá trị được đánh dấu màu đỏ: https://www.w3schools.com/excel/median6.png 
+
+@@@ EXCEL MODE FUNCTION
+- Hàm MODE là hàm được tạo sẵn trong Excel, dùng để tìm số được nhìn thấy nhiều nhất.
+- Hàm này luôn trả về một số duy nhất.
+- Nó được gọi là  =MEAN.SNGL
+=> Trả về số xuất hiện nhiều nhất trong một phạm vi hoặc mảng.
+
++) Cách sử dụng  =MODE theo từng bước:
+1.  Chọn một ô (B10)
+2.  Kiểu  =MODE.SNGL: https://www.w3schools.com/excel/mode2.png
+3.  Nhập đúp vào lệnh  MODE.SNGL:  https://www.w3schools.com/excel/mode3.png
+4.  Chọn một phạm vi (B2:E7):  https://www.w3schools.com/excel/mode4.png
+5.  Nhấn enter:  https://www.w3schools.com/excel/mode5.png
+==> Nó trả về số 1 được nhìn thấy 7 lần. Số gần nhất với nó là 3và 4 được nhìn thấy 3 lần mỗi số.
+
+@@@ EXCEL NPV FUNCTION
+- Hàm NPV được sử dụng để tính Giá trị thu nhập ròng (NPV)(Net Present Value)
+- Nó được gọi là  =NPV
+CÚ PHÁP:  =NPV(rate, value1, value2,...)
+CHÚ THÍCH:  tỷ lệ: Tỷ lệ chiết khấu  ; giá trị: Các ô chứa dòng tiền
+
++) Các sử dụng hàm NPV trong Excel
+- Để tính toán và tìm hiểu xem khoản đầu tư có mang lại lợi nhuận trong tương lai hay không, hãy sử dụng NPV .
+     Chúng ta sẽ sử dụng 10% trong ví dụ này
+1.  Chọn ô (B9)
+2.  Kiểu  10%:  https://www.w3schools.com/excel/img_excel_npv_type_rate.png
+3.  Nhấn enter
+(Đảm bảo rằng giá trị bạn nhập dưới dạng phần trăm  %  )
+4.  Chọn ô (E9)
+5.  Kiểu  =NPV:  https://www.w3schools.com/excel/img_excel_npv_function_setup.png
+6.  Nhấp đúp vào lệnh NPV
+7.  Chọn ô (B9):  https://www.w3schools.com/excel/img_excel_npv_values_added_to_function.png
+8.  Kiểu   ,      hoặc      ;
+9.  Chọn phạm vi (B2:K2):  https://www.w3schools.com/excel/img_excel_npv_values_added_to_function.png
+10.  Nhấn enter:  https://www.w3schools.com/excel/img_excel_npv_function_completed.png
+==> Bạn vừa tính được NPV trong mười năm bằng cách sử dụng tỷ lệ chiết khấu 10%
+
+@@@ EXCEL OR FUNCTION
+- Hàm  OR  được tạo sẵn trong Excel, trả về giá trị ĐÚNG hoặc SAI dựa trên hai hoặc nhiều điều kiện.
+- Nó được gọi là  =OR
+LƯU Ý: Hàm  OR  thường được sử dụng cùng với hàm IF
+
+CÚ PHÁP:  =OR([logical1], [logical2],...)
+( Các điều kiện được gọi là [logical1], [logical2], v.v. )
+
++) Các điều kiện có thể kiểm tra những thứ như: 
+    - Nếu một số lớn hơn một số khác  >
+    - Nếu một số nhỏ hơn một số khác  <
+    - Nếu một số hoặc văn bản bằng một cái gì đó  =
+
++) Ví dụ về hàm  OR
+Kiểm tra xem loại Pokemon đó có phải là nước hay có chỉ số phòng thủ lớn hơn 60 không. Hàm trả về "TRUE" hoặc "FALSE".
+
+VÍ DỤ hàm OR từng bước một:
+1.  Chọn ô (D2)
+2.  Kiểu  =OR:  https://www.w3schools.com/excel/img_excel_or2.png
+3.  Nhấp đúp vào lệnh OR
+4.  Chỉ định điều kiện đầu tiên B2="Water":  https://www.w3schools.com/excel/img_excel_or3.png
+5.  Kiểu     ,     hoặc       ;
+6.  Chỉ định điều kiện thứ hai C2>60
+Làm tương tự các điều kiện dưới:  https://www.w3schools.com/excel/img_excel_or4.png
+7.  Nhấn enter:  https://www.w3schools.com/excel/img_excel_or5.png
+LƯU Ý:  Bạn có thể thêm nhiều điều kiện hơn bằng cách lặp lại các bước 5-6 trước khi nhấn enter.
+LƯU Ý: Giá trị văn bản phải nằm trong dấu ngoặc kép: " "
+
++) Ví dụ hàm OR (Có IF)
+LƯU Ý: Hàm IF cho phép bạn chỉ định giá trị trả về.
+
+CÚ PHÁP:   =IF([logical_test, [value_if_true], [value_if_false])
+
++) Hàm OR thay thế cho hàm điều kiện  logical_test:
+VÍ DỤ hàm OR làm điều kiện cho hàm IF từng bước một:
+1.  Chọn ô (D2)
+2.  Kiểu   =IF: https://www.w3schools.com/excel/img_excel_if_or.png 
+3.  Nhấp đúp vào lệnh  IF
+4.  Kiểu  OR:  https://www.w3schools.com/excel/img_excel_if_or2.png
+5.  Nhấp đúp vào lệnh  OR
+6.  Chỉ định kiểu điều kiện đầu tiên B2="Water":  https://www.w3schools.com/excel/img_excel_if_or3.png
+7.  Kiểu   ,       hoặc       ;
+8.  Chỉ định kiểu điều kiện thứ hai C2>60
+9.  Kiểu   ,       hoặc       ;
+10.  Chỉ định giá trị "Yes" khi một hoặc cả hai điều kiện là ĐÚNG
+11.  Kiểu   ,       hoặc       ;
+12.  Chỉ định giá trị "No" khi cả hai điều kiện đều SAI
+Làm tương tự các điều kiện dưới:  https://www.w3schools.com/excel/img_excel_if_or4.png
+13. Nhập  )  và nhấn enter: https://www.w3schools.com/excel/img_excel_if_or5.png 
+
+@@@ EXCEL RAND FUNCTION
+- Hàm RAND được sử dụng để tạo số ngẫu nhiên.
+- Nó được gọi là   =RAND
+(Rand có thể được sử dụng để tạo ra bất kỳ số ngẫu nhiên nào, Bạn có thể xác định giới hạn, tạo tập dữ liệu ngẫu nhiên và nhiều chức năng khác.)
+
++) Để sử dụng hàm RAND mặc định, hãy viết:   =RAND()
++) Để sử dụng hàm RAND nhận một số ngẫu nhiên lên đến một giá trị nhất định, hãy viết:  =RAND()*value
++) Để sử dụng hàm RAND nhận một số nguyên, hãy viết:  =INT(RAND())
+
++) Cách sử dụng hàm RAND
+- Để nhận số ngẫu nhiên, hãy sử dụng RAND.
+1.  Chọn một ô (A1)
+2.  Kiểu  =RAND:  https://www.w3schools.com/excel/img_excel_rand1.png
+3.  Nhập đúp vào lệnh RAND
+4.  Đóng hàm bằng (    )   ):  https://www.w3schools.com/excel/img_excel_rand2.png
+5.  Nhấn enter:  https://www.w3schools.com/excel/img_excel_rand3.png
+
++) Cách sử dụng hàm RAND với giá trị giới hạn được xác định:
+1.  Xác định giới hạn (*10):  https://www.w3schools.com/excel/img_excel_rand4.png
+2.  Nhấn enter:  https://www.w3schools.com/excel/img_excel_rand5.png
+
++) Cách nhận số nguyên bằng hàm RAND
+1.  Thêm (INT) trước hàm RAND: https://www.w3schools.com/excel/img_excel_rand6.png
+2.  Nhấn enter: https://www.w3schools.com/excel/img_excel_rand7.png
+
++) Cách tạo nhiều số ngẫu nhiên:
+1.  Kéo góc dưới bên phải của ô xuống để tạo thêm số:  https://www.w3schools.com/excel/img_excel_rand8.png
+==> Có 10 số ngẫu nhiên được tạo ra ở cột A !: https://www.w3schools.com/excel/img_excel_rand9.png
+
+@@@ EXCEL RIGHT FUNCTION 
+- Hàm RIGHT được sử dụng để lấy một lượng ký tự đã chọn, đếm từ bên phải của ô Excel. Số đã chọn phải lớn hơn 0 và được đặt thành 1 theo mặc định.
+- Nó được gọi là  =RIGHT
+
++) Nếu bạn muốn sử dụng hàm này trên một ô riêng lẻ, hãy viết:  =RIGHT(cell)
++) Nếu bạn muốn sử dụng hàm này trên một phạm vi ô, hãy viết:  RIGHT(start cell:end cell)
+
++) Cách sử dụng hàm RIGHT
+- Để lấy giá trị từ phía bên phải của ô Excel, hãy sử dụng RIGHT.
+1.  Chọn ô (E2)
+2.  Kiểu  =RIGHT:  https://www.w3schools.com/excel/img_excel_right1.png
+3.  Nhấp đúp vào lệnh RIGHT
+4.  Chọn một ô (A2):  https://www.w3schools.com/excel/img_excel_right2.png
+5.  Nhấn enter:  https://www.w3schools.com/excel/img_excel_right3.png
+==> =RIGHT(A2) sử dụng chức năng mặc định là RIGHT và lấy ký hiệu cuối cùng từ ô A2.
+
++) Cách sử dụng hàm  RIGHT  với độ dài ký tự được xác định
+1.  Chọn một ô (E2)
+2.  Kiểu  RIGHT:  https://www.w3schools.com/excel/img_excel_right4.png
+3.  Nhấp đúp vào lệnh RIGHT
+4.  Nhập tên ô (A2) và xác định độ dài ký tự bạn muốn lấy, sử dụng     ,     hoặc     ;    làm dấu phân cách (A2,3):  https://www.w3schools.com/excel/img_excel_right4.png
+5.  Nhấn enter:  https://www.w3schools.com/excel/img_excel_right5.png
+
++) Cách sử dụng hàm  RIGHT  trên một phạm vi ô
+1.  Chọn một ô (E2)
+2.  Kiểu  =RIGHT
+3.  Nhấp đúp vào lệnh  RIGHT
+4.  Chọn các ô (A2:A4) và xác định độ dài của các ký tự bạn muốn lấy sử dụng       ,     hoặc     ;     làm dấu phân cách ( A2:A4,3): https://www.w3schools.com/excel/img_excel_right6.png
+5.  Nhấn enter:  https://www.w3schools.com/excel/img_excel_right7.png
+
+@@@ EXCEL  STDEV.P  FUNCTION
+- Hàm STDEV.P là hàm được tạo sẵn trong Excel, dùng để tính Độ lệch chuẩn (Std) cho toàn bộ dân số.
+- Nó được gọi là  =STDEV.P
+LƯU Ý: hàm này bỏ qua các ô có văn bản và logic.
+
++) Cách sử dụng chức năng  =STDEV.P
+1.  Chọn một ô (H5)
+2.  Kiểu  =STDEV.P:  https://www.w3schools.com/excel/stdevp2.png
+3.  Nhấp đúp vào lệnh STDEV.P
+4.  Chọn một phạm vi (E2:E755): https://www.w3schools.com/excel/stdevp3.png 
+5.  Nhấn enter: https://www.w3schools.com/excel/stdevp4.png
+==> Hàm STDEV.P đã trả về thành công Độ Lệch Chuẩn cho toàn bộ số dưới dạng 113,4497844.
+
+@@@ EXCEL STDEV.S FUNCTION
+- Hàm STDEV.S là hàm được tạo sẵn trong Excel, dùng để tính Độ Lệch Chuẩn (Std) cho một mẫu.
+- Nó được gọi là  =STDEV.S
+LƯU Ý: Hàm này bỏ qua các ô có văn bản và logic.
+
++) Cách sử dụng chức năng  =STDEV.S
+1.  Chọn một ô (H5)
+2.  Kiểu  =STDEV.S:  https://www.w3schools.com/excel/stddevs2.png
+3.  Nhấp đúp vào lệnh STDEV.S
+4.  Chọn một phạm vi (E2:E21):  https://www.w3schools.com/excel/stddevs3.png
+5.  Nhấn enter:  https://www.w3schools.com/excel/stddevs4.png
+==> Hàm  STDEV.S đã trả về thành công Độ Lệch Chuẩn 113,2319 cho mẫu chỉ số Tổng.
+
+@@@ EXCEL SUM FUNCTION
+- Hàm SUM là hàm được tạo sẵn trong Excel, dùng để cộng các số trong một phạm vi.
+- Nó được gọi là  =SUM
+LƯU Ý: Hàm  =SUM cộng các ô trong một phạm vi, cả số âm và số dương.
+
++) Cách sử dụng chức năng  =SUM
+1.  Chọn một ô (D12)
+2.  Kiểu  =SUM:  https://www.w3schools.com/excel/sum3.png
+3.  Nhấp đúp vào lệnh SUM
+4.  Chọn một phạm vi (D2:D10) :  https://www.w3schools.com/excel/sum4.png
+5.  Nhấn enter:  https://www.w3schools.com/excel/sum5.png
+LƯU Ý: Nếu mình thêm, thay đổi hoặc cập nhật giá trị khác thì hàm SUM cũng sẽ thêm, cập nhật hoặc thay đổi theo.
+==> Hàm  =SUM  cộng cả số âm và số dương.
+
+@@@ EXCEL SUMIF FUNCTION
+- Hàm SUMIF là hàm được tạo sẵn trong Excel, dùng để tính tổng các giá trị trong một phạm vi dựa trên điều kiện đúng hoặc sai.
+- Nó được gọi là  =SUMIF
+CÚ PHÁP:  =SUMIF(range, criteria, [sum_range])
+
++) Tình trạng này được gọi là criteria, có thể kiểm tra những điều như:
+     - Nếu một số lớn hơn một số khác >
+     - Nếu một số nhỏ hơn một số khác <
+     - Nếu một số hoặc văn bản bằng một cái gì đó  =
+- Đây  [sum_range] là phạm vi mà hàm tính tổng.
+
+LƯU Ý:  [sum_range]  là tùy chọn. Nếu không được chỉ định, hàm sẽ tính tổng của cùng một phạm vi với điều kiện.
+
++) Ví dụ hàm SUMIF
+1.  Chọn ô (F3)
+2.  Kiểu  =SUMIF:  https://www.w3schools.com/excel/img_excel_sumif2.png
+3.  Nhấp đúp vào lệnh  SUMIF
+4.  Chỉ định phạm vi cho điều kiện B2:B10 (các giá trị Loại 1):  https://www.w3schools.com/excel/img_excel_sumif3.png
+5.  Kiểu   ,       hoặc       ;
+6.  Chỉ định tiêu chí (ô E3 có giá trị "Cỏ")
+7.  Kiểu   ,       hoặc       ;
+8.  Chỉ định phạm vi cho tổng C2:C10 (Tổng giá trị)
+9.  Kiểu   ,       hoặc       ;
+Làm tương tự các điều kiện dưới:  https://www.w3schools.com/excel/img_excel_sumif4.png
+10.  Nhấn enter:  https://www.w3schools.com/excel/img_excel_sumif5.png
+
+@@@ EXCEL SUMIFS FUNCTION
+- Hàm SUMIFS là hàm được tạo sẵn trong Excel, dùng để tính tổng của một phạm vi dựa trên một hoặc nhiều điều kiện đúng hoặc sai.
+- Nó được gọi là  =SUMIFS
+CÚ PHÁP:  =SUMIFS(sum_range, criterial_range1, criteria1, [criteria_range2, criteria2]...)
+
++) Các điều kiện được gọi là criteria1, criteria2, v.v, có thể kiểm tra những điều như:
+     - Nếu một số lớn hơn một số khác >
+     - Nếu một số nhỏ hơn một số khác <
+     - Nếu một số hoặc văn bản bằng một cái gì đó =
+- Dấu criteria_range1, criteria_range2, v.v là các phạm vi mà hàm kiểm tra các điều kiện.
+-  [sum_range] là phạm vi mà hàm tính tổng.
+
++) Ví dụ hàm SUMIFS
+1.   Chọn ô (H3)
+2.  Kiểu  =SUMIFS:  https://www.w3schools.com/excel/img_excel_sumifs2.png
+3.   Nhấp đúp vào lệnh
+4.   Chỉ định phạm vi cho tổng (C2:C759) (Tổng giá trị): https://www.w3schools.com/excel/img_excel_sumifs3.png
+5.   Kiểu   ,       hoặc       ;
+6.   Chỉ định phạm vi cho điều kiện đầu tiên (B2:B759) (Các giá trị loại 1)
+7.   Kiểu   ,       hoặc       ;
+8.   Chỉ định tiêu chí (ô F3 có giá trị :Nước")
+9.   Kiểu   ,       hoặc       ;
+10.  Chỉ định phạm vi cho điều kiện thứ hai D2:D759 (các giá trị thế hệ)
+11.  Kiểu   ,       hoặc       ;
+12.  Chỉ định tiêu chí (ô G3 có giá trị "1")
+Làm tương tự các điều kiện dưới:  https://www.w3schools.com/excel/img_excel_sumifs4.png
+13.  Nhấn enter:  https://www.w3schools.com/excel/img_excel_sumifs5.png
+
+@@@ EXCEL TRIM FUNCTION
+- Hàm TRIM được tạo sẵn trong Excel và được sử dụng để loại bỏ khoảng cách văn bản không đều và giữ nguyên khoảng cách đơn giữa các từ.
+- Nó được gọi là  =TRIM
+
++) Nếu bạn muốn sử dụng hàm trên một ô riêng lẻ, hãy viết:  =TRIM(cell)
++) Nếu bạn muốn sử dụng hàm trên một phạm vi ô, hãy viết:  =TRIM(start cell:end cell)
+LƯU Ý: Khoảng cách không đều là khoảng cách không cần thiết trong tập dữ liệu có thể xảy ra trước, sau hoặc giữa văn bản hoặc số trong một ô.
+
++) Ví dụ về hàm TRIM
+- Sử dụng Trim để dọn dẹp các khoảng trống không đều trong tập dữ liệu trong phạm vi A2:C21.
+LƯU Ý:  Để xác định phạm vi, hãy phân tách các giá trị phạm vi bằng ký hiệu dấu hai chấm    :
+Cách sử dụng hàm TRIM
+1.  Chọn môt ô (E2)
+2.  Kiểu  =TRIM:  https://www.w3schools.com/excel/img_excel_trim1.png
+3.  Nhấp đúp vào lệnh TRIM
+4.  Chọn một phạm vi (A2:C21):  https://www.w3schools.com/excel/img_excel_trim2.png
+5.  Nhấn enter:  https://www.w3schools.com/excel/img_excel_trim3.png
+
+VÍ DỤ KHÁC: (Sử dụng chức năng   =TRIM   với khoảng cách giữa các văn bản)
+https://www.w3schools.com/excel/img_excel_trim4.png
+kết quả:  https://www.w3schools.com/excel/img_excel_trim5.png
+
+@@@ EXCEL VLOOKUP FUNCTION
+- Hàm VLOOKUP là hàm được tạo sẵn trong Excel, cho phép tìm kiếm trên nhiều cột.
+CÚ PHÁP: VLOOKUP(lookup_value, table_array, col_index_num, [range_lookup])
+LƯU Ý:  Cột chứa dữ liệu dùng để tra cứu phải luôn ở bên trái.
+
+- Lookup_value: Chọn ô mà giá trị tìm kiếm sẽ được nhập vào.
+- Table_array: Phạm vi bảng, bao gồm tất cả các ô trong bảng.
+- Col_index_num: Dữ liệu đang được tra cứu. Đầu vào là số của cột, đếm từ bên trái:
+   https://www.w3schools.com/excel/vlookup_col.png
+- Range_lookup:  TRUE nếu là số (1) hoặc FALSE nếu là văn bản (0).
+LƯU Ý: Cả 1/0 và True/False đều có thể được sử dụng trong Range_lookup .
+
++) Cách sử dụng hàm VLOOKUP
+1.   Chọn một ô (H4)
+2.  Kiểu  =VLOOKUP:  https://www.w3schools.com/excel/vlookup2.png
+3.  Nhấp đúp vào lệnh  VLOOKUP:  https://www.w3schools.com/excel/vlookup3.png
+4.  Chọn ô nơi giá trị tìm kiếm sẽ được nhập (H3): https://www.w3schools.com/excel/vlookup4.png
+5.  Kiểu   ,       hoặc       ;
+6.  Phạm vi bảng đánh dấu (A2:E21):  https://www.w3schools.com/excel/vlookup5.png
+7.  Kiểu   ,       hoặc       ;
+8.  Nhập số cột tính từ bên trái (2):  https://www.w3schools.com/excel/vlookup6.png
+=> Hình mình họa cho việc chọn col_index_number 2 :  https://www.w3schools.com/excel/vlookup_col2.png
+9.  Gõ Đúng (1) hoặc Sai (0) (1):  https://www.w3schools.com/excel/vlookup7.png
+10.  Nhấn enter:  https://www.w3schools.com/excel/vlookup8.png
+==> Hàm trả về #N/A giá trị. Điều này là do chưa nhập bất kỳ giá trị nào vào Search ID# H3.
+11.  Nhập giá trị vào ô được chọn cho Lookup_valueH3(7):  https://www.w3schools.com/excel/vlookup9.png
+==>  Hàm VLOOKUP đã tìm thấy thành công Squirtle có ID# 7.
+- Một lần nữa hãy nhập (H3)4 ==> Hàm trả về tên Charmanders, có ID# là 4.
+
+@@@ EXCEL XOR FUNCTION
+- Hàm XOR là hàm được tạo sẵn trong Excel, trả về giá trị ĐÚNG hoặc SAI dựa trên hai hoặc nhiều điều kiện .
+LƯU Ý:  Hàm XOR thường được sử dụng cùng với hàm IF .
+- Nó được gọi là  =XOR
+CÚ PHÁP:  =XOR([logical1], [logical2],...)
+
++) Các điều kiện được gọi là [logical1], [logical2],v.v.
++) Các điều kiện có thể kiểm tra những thứ như:
+     - Nếu một số lớn hơn một số khác >
+     - Nếu một số nhỏ hơn một số khác <
+     - Nếu một số hoặc văn bản bằng một cái gì đó =
+- Đối với hai điều kiện, bạn có thể nghĩ về hàm XOR như sau: " hoặc cái này hoặc cái kia, nhưng không phải cả hai "
+
++) Ví dụ về hàm XOR
+1.  Chọn một ô (D2)
+2.  Kiểu  =XOR:  https://www.w3schools.com/excel/img_excel_xor2.png
+3.  Nhấp đúp vào lệnh  XOR
+4.  Chỉ định điều kiện đầu tiên B2="Fire"  :  https://www.w3schools.com/excel/img_excel_xor3.png
+5.  Kiểu   ,       hoặc       ;
+6.  Chỉ định điều kiện thứ hai C2<60
+Làm tương tự với các điều kiện dưới:  https://www.w3schools.com/excel/img_excel_xor4.png
+7.  Nhấn enter:  https://www.w3schools.com/excel/img_excel_xor5.png
+LƯU Ý: Bạn có thể thêm nhiều điều kiện hơn bằng cách lặp lại các bước 5-6 trước khi nhấn enter. Hàm XOR trả về "True" nếu số điều kiện là ĐÚNG(1,3,5,...).
+#Giải thích:
+     Vì giá trị trong ô B2 không phải là "Fire" nên điều kiện đầu tiên là FALSE .
+     Vì giá trị trong ô C2 nhỏ hơn 60 nên điều kiện thứ hai là ĐÚNG .
+==> Đối với hai điều kiện, chỉ cần một điều kiện là ĐÚNG thì hàm XOR sẽ trả về ĐÚNG.
+
++) Ví dụ hàm XOR (có IF)
+LƯU Ý:  Hàm IF cho phép bạn chỉ định giá trị trả về.
+CÚ PHÁP:   =IF(logical_test, [value_if_true], [value_if_false])
+
++) Hàm XOR thay thế cho điều kiện logical_test
+Ví dụ hàm XOR làm điều kiện cho hàm IF, từng bước một:
+1.  Chọn ô (D2)
+2.  Kiểu  =IF:  https://www.w3schools.com/excel/img_excel_if_xor.png
+3.  Nhấp đúp vào lệnh  IF
+4.  Kiểu  XOR: https://www.w3schools.com/excel/img_excel_if_xor2.png
+5.  Chỉ định điều kiện đầu tiên B2="Fire":  https://www.w3schools.com/excel/img_excel_if_xor3.png
+6.  Kiểu   ,       hoặc       ;
+7.  Chỉ định điều kiện thứ hai C2<60
+8.  Kiểu   ),       hoặc       );
+9.  Chỉ định giá trị "Yes" khi chỉ có một điều kiện là ĐÚNG
+10.  Kiểu   ,       hoặc       ;
+11.  Chỉ định giá trị "No" khi cả hai đều là False hoặc TRUE cùng lúc
+Làm tương tự với các điều kiện dưới: https://www.w3schools.com/excel/img_excel_if_xor4.png
+12.  Nhập  )  và nhấn enter:  https://www.w3schools.com/excel/img_excel_if_xor5.png
+
+@@@ How to Convert Time to Seconds Using Excel(Cách chuyển đổi thời gian sang giây bằng Excel)
+- Thời gian có thể được chuyển đổi thành giây bằng Excel.
+
+- Con số 86400 có thể được sử dụng để chuyển đổi thời gian sang giây:  https://www.w3schools.com/excel/img_excel_conversion_number.png
+#Giải thích
+Excel sử dụng hệ thống 24 giờ.
+Mỗi ngày có 24 giờ .
+Một giờ bằng 60 phút .
+Một phút bằng 60 giây .
+24(giờ) * 60(phút) * 60(giây) = 86400
+
+VÍ DỤ:  00:01 * 86400 = 60  (Ví dụ trả về 60 vì một phút ( 00:01) bằng 60 giây. )
+#Giải thích
+Mỗi ngày có 24 giờ.
+Mỗi giờ có thể được hiểu là một phần trăm của tổng số giờ trong ngày.
+01:00 = 1/24
+02:00 = 2/24
+03:00 = 3/24
+và vân vân.
+
+- Có thể sử dụng phần trăm để tìm giây.
+VÍ DỤ:  15:00 * 86400 = 54000 (Mười lăm giờ bằng 54000 giây.) (15:00 là 15/24 ( 0.625).) ==> 0.625 * 86400 = 54000
+- Nhân để được 86400
+24 (hours) * 60 (minutes) * 60 (seconds) = 86400
+
+@@@ How to Find the Difference Between Two Times Using Excel(Cách Tìm Sự Khác Biệt Giữa Hai Lần Sử Dụng Excel)
+- Thời gian có thể chuyển đổi thành giây bằng Excel.
+
+? Làm thế nào để tìm sự khác biệt giữa hai thời gian ?
+Sao chép các giá trị để làm theo ví dụ. Dán các giá trị trực tiếp vào trang tính của bạn:  https://www.w3schools.com/excel/img_excel_time_calculation_setup_seconds.png
++) Bước 1: Tạo một trang tính và thiết lập các giá trị
+Thông tin: Excel có thể thay đổi định dạng khi bạn sử dụng số 86400. Hãy đảm bảo đổi lại định dạng thành số nếu nó chuyển sang định dạng thời gian.
++) Bước 2: Chuyển đổi thời gian sang giây
+Chúng ta hãy nhân thời gian với 86400
+Chọn ô (C2)
+Chuyển đổi thời gian sang giây cho Thời gian A
+Tính Toán:  B2(14:00) * G1(86400) = 50400   :  https://www.w3schools.com/excel/img_excel_find_seconds.png
+Lặp lại tương tự Thời gian cho B: ( B3(16:00) * G1(86400) )
++) Bước 3: Tìm sự khác biệt tính bằng giây
+Chọn ô (F9)
+Trừ Thời gian B khỏi Thời gian A để tìm ra sự khác biệt.
+Sử dụng số giây đã chuyển đổi để tính toán (các số ở Cột C).
+Tính Toán: C3(57600) - C2(50400) = 7200 Seconds : https://www.w3schools.com/excel/img_excel_difference_time_a_time_b.png
++) Bước 4: Chuyển đổi giây sang phút
+Chia giây cho 60 để tìm phút
+Chọn ô (F10)
+Tính Toán: F9(7200) / G2(60) = 120 Minutes : https://www.w3schools.com/excel/img_excel_convert_to_minutes.png
++) Bước 5: Chuyển đổi phút sang giờ
+Chia số phút cho 60 để tìm số giờ
+Chọn ô (F11)
+Tính Toán: F10(120) / G3(60) = 2 Hours : https://www.w3schools.com/excel/img_excel_convert_to_hours.png
+
+==> Bạn đã tìm thành công khoảng thời gian giữa hai điểm 14:00 và 16:00. ==> Câu trả lời đúng là 7200 Seconds or 120 Minutes or 2 Hours.
+
+@@@ How to Calculate NPV Using Excel
+- NPV(Net Present Value)(Giá trị hiện tại ròng) là công thức tài chính được sử dụng để chiết khấu dòng tiền trong tương lai.
+- Phép tính này được thực hiện để tìm hiểu xem khoản đầu tư có mang lại lợi ích trong tương lai hay không.
+(Hãy nhớ rằng tiền luôn có giá trị ở hiện tại so với tương lai)
+(Đó là lý do tại sao chúng ta chiết khấu dòng tiền trong tương lai)
+(Bạn có thể làm gì với số tiền đó nếu không chi cho dự án này?)
+
++) Công thức NPV(Net Present Value)
+CÔNG THỨC:  NPV = Rt / (1 + i)^t
+Với:  
+   R = LỢI NHUẬN(Return) xác định thu nhập, số tiền bạn kiếm được..
+   t = THỜI GIAN(Time) dùng để xác định khoảng thời gian của những gì bạn đang tính toán.
+   i = TỶ LỆ CHIẾT KHẤU(Discount Rate) được sử dụng để xác định yêu cầu lợi nhuận của bạn.
+
++) Cách tính NPV bằng Excel
+  +) Bước 1: Tạo một trang tính và thiết lập các giá trị
+Trong ví dụ này, chúng ta sẽ tính NPV trong khoảng thời gian 10 năm.
+Tỷ lệ chiết khấu, lợi nhuận yêu cầu được đặt ở mức 10% .
+https://www.w3schools.com/excel/img_excel_npv_setup.png
+(Đảm bảo rằng bạn có 10% (phần trăm) làm đầu vào chứ không chỉ 10 trong ô B9)
+  +) Bước 2: Bắt đầu hàm NPV
+Chọn ô (E9)
+Kiểu  =NPV:  https://www.w3schools.com/excel/img_excel_npv_function.png
+Chọn chức năng  =NPV  bằng cách nhấp vào nó
+  +) Bước 3: Nhập giá trị NPV
+Chọn ô (B9) để áp dụng "tỷ lệ"
+Nhập  ,   hoặc   ;    để tách và chuyển sang giá trị(value)
+Chọn phạm vi B2:K2 :  https://www.w3schools.com/excel/img_excel_npv_function_values_added.png
+Nhấn enter:  https://www.w3schools.com/excel/img_excel_npv_function_done.png
+
+==> Bạn đã tính toán thành công NPV trong thời hạn 10 năm và áp dụng tỷ lệ chiết khẩu 10%. ==> Đáp án đúng là 377,87.
+
+@@@ How to remove Duplicates with Excel(Cách xóa dữ liệu trùng lặp trong Excel)
+- Chức năng Xóa mục trùng lặp  (Nút xóa trùng lặp)   được sử dụng để xóa các mục trùng lặp.
+- Các mục trùng lặp là các giá trị có hai hoặc nhiều mục giống nhau.
+- Có thể nhập cả số và văn bản.
+
+VÍ DỤ:  A1(5), A2(5), A3(2)
+(A1 và A2 là bản sao vì chúng có cùng giá trị)
+
++) Làm thế nào để loại bỏ các giá trị trùng lặp
+  +) Bước 1: Chọn một phạm vi
+Chọn phạm vi bạn muốn xóa các giá trị trùng lặp
+Cần có ít nhất hai ô có giá trị
+https://www.w3schools.com/excel/img_excel_select_a_range.png
+(Excel sẽ tự động bao gồm các ô có liên quan)
+( Điều này giúp bạn không phá vỡ mối quan hệ giữa các ô(cell) )
+  +) Bước 2: Nhấp vào nút xóa mục trùng lặp
+Tìm nút bên dưới tab Dữ liệu trên thanh điều hướng Ribbon
+Bắt đầu lệnh bằng cách nhấn nút :  https://www.w3schools.com/excel/img_excel_remove_duplicates_button.png
+  +) Bước 3: Chọn cột
+Chọn một hoặc nhiều cột có giá trị
+Nhấn "OK" sau khi bạn đã chọn xong các cột : https://www.w3schools.com/excel/img_excel_select_columns_duplicate_values.png
+
++) Đã xóa các bản sao
+- Khi các cột đã được chọn và bạn nhấn nút "OK", các mục trùng lặp sẽ bị xóa.
+
+VÍ DỤ: 
+- Trong ví dụ này, chúng tôi sẽ xóa các mục trùng lặp trong Cột B(Tuổi).
+Chọn Cột B(Tuổi):  https://www.w3schools.com/excel/img_excel_remove_duplicates_for_column_b.png
+Nhấn nút "OK":  https://www.w3schools.com/excel/img_excel_press_ok_button.png
+==> 1 giá trị trùng lặp đã bị xóa và còn lại 3 giá trị duy nhất.
+
+TIPS: Sử dụng chức năng xóa trùng lặp một cách cẩn thận đối với các tập dữ liệu lớn. Nếu sử dụng sai cách, nó có thể xóa đi dữ liệu hữu ích.
+
+______________________________________________________________________________________________________________________________________________Hết____________________________________________________________________________________________________________
+
